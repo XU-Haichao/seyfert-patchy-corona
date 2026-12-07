@@ -241,7 +241,7 @@ def main() -> None:
     ax2.set_xscale("log"); ax2.set_xlim(15.0, 450.0); ax2.set_ylim(0.0, 0.22)
     ax2.set_xlabel(r"$kT_{\rm e}\ (\mathrm{keV})$", fontsize=8.8)
     ax2.set_ylabel(r"Effective albedo $a$", fontsize=8.8)
-    ax2.set_title(r"(b) Albedo along $y_{\rm slab}=0.63$", fontsize=8.2, pad=4)
+    ax2.set_title(r"(b) Albedo along $y=0.63$", fontsize=8.2, pad=4)
     ax2.grid(True, ls=":", lw=0.4, alpha=0.4)
     ax2.legend(loc="upper left", fontsize=5.3, frameon=True, facecolor="white", edgecolor="#cccccc",
                handlelength=1.4, borderpad=0.22, labelspacing=0.16)

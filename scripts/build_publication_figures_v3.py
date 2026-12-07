@@ -217,7 +217,7 @@ def make_fig2(sample_rows: list[dict], cont_data: dict) -> None:
 
     axL.set_xlim(0.15, 0.95)
     axL.set_ylim(0, 11.5)
-    axL.set_xlabel(r"$y_{\rm slab}$")
+    axL.set_xlabel(r"$y$")
     axL.set_ylabel("Number of AGNs")
     axL.legend(loc="upper left", fontsize=8.2, frameon=True, facecolor="white", edgecolor="#cccccc", borderpad=0.30)
 
@@ -247,7 +247,7 @@ def make_fig2(sample_rows: list[dict], cont_data: dict) -> None:
     axR.set_xlim(9.5, 560.0)
     axR.set_ylim(0.02, 1.04)
     axR.set_xlabel(r"$kT_{\rm e}\ (\mathrm{keV})$")
-    axR.set_ylabel(r"$y_{\rm slab}$")
+    axR.set_ylabel(r"$y$")
 
     short_lbl = {"BLS1": "BLS1", "CLAGN": "CLAGN", "Disputed": "Disputed", "NLS1": "Core NLS1"}
     sym_handles = [
@@ -407,7 +407,7 @@ def make_fig4(sample_rows: list[dict]) -> None:
     axR.set_xlim(9.5, 560.0)
     axR.set_ylim(0.05, 1.38)
     axR.set_xlabel(r"$kT_{\rm e}\ (\mathrm{keV})$")
-    axR.set_ylabel(r"$y_{\rm slab}$")
+    axR.set_ylabel(r"$y$")
 
     curve_handles = [Line2D([0], [0], color=c, lw=1.4, label=lbl) for _, c, lbl in d_specs]
     curve_handles += [Line2D([0], [0], color="#333333", ls=ls, lw=1.25, label=lbl) for _, ls, _, lbl in g_specs]

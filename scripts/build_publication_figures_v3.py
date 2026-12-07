@@ -2,7 +2,7 @@
 """Generate finalized MNRAS publication figures (Figs. 1–7 + Fig. B1) strictly following
 plot_style.py physical dimensions (single-column = 3.5 in, double-column = 7.2 in):
 
-  Fig. 1:  fig1_kTe_tau_27sources.{pdf,png}                 [single-column 3.5 x 2.75 in]
+  Fig. 1:  fig1_kTe_tau_27sources.{pdf,png}                 [double-column 7.2 x 3.25 in, Left=(kTe,tau)+Gamma contours, Right=Gamma hist]
   Fig. 2:  fig2_y_hist_and_kTe_y.{pdf,png}                  [double-column 7.2 x 3.25 in]
   Fig. 3:  fig3_kTe_lambdaEdd_mass_split.{pdf,png}          [double-column 7.2 x 4.25 in, Left=All, Right=Low/High M_BH]
   Fig. 4:  fig4_dloc_g_equilibrium_2panel.{pdf,png}         [double-column 7.2 x 3.25 in]
@@ -50,6 +50,7 @@ HBM_JSON = DATA_DIR / "hbm_2d_posteriors_v3_summary.json"
 PAIR_CSV = DATA_DIR / "dloc_g_pair_balance_5eV.csv"
 HEMI_CSV = DATA_DIR / "hemisphere_pair_balance_5eV.csv"
 KAPPA_RATIOS = ROOT / "reproduction/kappa_2_10_20261203/sources27_broadband_ratios.json"
+GAMMA_JSON = ROOT / "reproduction/gamma_contours_20261203/gamma_24x24_grid.json"
 
 # 4-class visual grammar for colorful class-distinguishing figures (Figs. 1, 2, 3)
 CLASS_STYLE = {
@@ -108,31 +109,48 @@ def save_fig(fig: plt.Figure, name: str) -> None:
 
 
 # ---------------------------------------------------------------------------
-# Fig. 1: Single-column (3.5 x 2.75 in) 27-source (kTe, tau_T) + lambda_Edd colorbar
+# Fig. 1: Double-column (7.2 x 3.25 in) Left = 27-source (kTe, tau_T) with
+#         Gamma_{2-10} contours & lambda_Edd colorbar; Right = Gamma_{2-10} histogram
 # ---------------------------------------------------------------------------
 def make_fig1(sample_rows: list[dict], cont_data: dict) -> None:
     sample_by_src = {r["source"]: r for r in sample_rows}
     ledd_all = np.array([10.0 ** float(r["logEdd"]) for r in sample_rows])
 
-    fig = plt.figure(figsize=get_single_column_size(row_height_scale=0.92))
-    gs = GridSpec(1, 2, width_ratios=[1.0, 0.055], wspace=0.05, left=0.175, right=0.835, top=0.96, bottom=0.185)
-    ax = fig.add_subplot(gs[0, 0])
-    cax = fig.add_subplot(gs[0, 1])
+    # Load exact compPSc Gamma_{2-10}(kTe, tau_T) grid & per-source Gamma_{2-10}
+    gdata = json.loads(GAMMA_JSON.read_text())
+    kt_g = np.array(sorted(set(r["kTe"] for r in gdata)), dtype=float)
+    ta_g = np.array(sorted(set(r["tau"] for r in gdata)), dtype=float)
+    G_mat = np.full((len(ta_g), len(kt_g)), np.nan)
+    for r in gdata:
+        G_mat[r["it"], r["ik"]] = float(r["gamma_mu05_5eV"])
+    spl_g5 = RectBivariateSpline(np.log10(ta_g), np.log10(kt_g), G_mat, kx=3, ky=3)
+
+    r5 = json.loads(KAPPA_RATIOS.read_text())["fixed_5eV"]
+    gamma_by_src = {x["source"]: float(x["gamma_2_10"]) for x in r5}
+    g_all = np.array([gamma_by_src[r["source"]] for r in sample_rows])
+    g_non = np.array([gamma_by_src[r["source"]] for r in sample_rows if r["in_non_nls1_22"] == "True"])
+
+    fig = plt.figure(figsize=get_double_column_size(row_height_scale=1.08))
+    axL = fig.add_axes([0.080, 0.165, 0.365, 0.785])
+    cax = fig.add_axes([0.453, 0.165, 0.015, 0.785])
+    axR = fig.add_axes([0.635, 0.165, 0.352, 0.785])
 
     cmap = plt.get_cmap("viridis")
     norm = LogNorm(vmin=float(ledd_all.min()), vmax=float(ledd_all.max()))
 
-    kt_grid = np.geomspace(9.0, 600.0, 260)
-
-    # Constant-y contours (y = 0.3, 0.6, 1.0) with 3 distinct linestyles + clean upper-right legend
-    y_specs = [
-        (0.3, ":",  0.80, r"$y=0.3$"),
-        (0.6, "--", 0.85, r"$y=0.6$"),
-        (1.0, "-.", 0.80, r"$y=1.0$"),
+    # Constant-Gamma_{2-10} contours from exact compPSc grid (1.6, 1.8, 2.0, 2.2)
+    kt_m = np.geomspace(10.0, 500.0, 140)
+    ta_m = np.geomspace(0.012, 6.8, 140)
+    KK, TT = np.meshgrid(kt_m, ta_m)
+    GG_m = spl_g5(np.log10(ta_m), np.log10(kt_m), grid=True)
+    g_specs = [
+        (1.6, "-.", 0.80, r"$\Gamma=1.6$"),
+        (1.8, "--", 0.90, r"$\Gamma=1.8$"),
+        (2.0, ":",  0.90, r"$\Gamma=2.0$"),
+        (2.2, "-",  0.70, r"$\Gamma=2.2$"),
     ]
-    for yv, ls, lw, _ in y_specs:
-        tv = tau_for_y(kt_grid, yv)
-        ax.plot(kt_grid, tv, ls=ls, color="#555555", lw=lw, alpha=0.85, zorder=1)
+    for gv, ls, lw, _ in g_specs:
+        axL.contour(KK, TT, GG_m, levels=[gv], colors=["#555555"], linewidths=[lw], linestyles=[ls], alpha=0.85, zorder=1)
 
     for item in cont_data["sources"]:
         sr = sample_by_src[item["source"]]
@@ -142,46 +160,65 @@ def make_fig1(sample_rows: list[dict], cont_data: dict) -> None:
         col = cmap(norm(ledd))
         for p in item["polygons_kTe_tau"]:
             arr = np.asarray(p, dtype=float)
-            ax.fill(arr[:, 0], arr[:, 1], facecolor=col, alpha=0.09, zorder=3)
-            ax.plot(arr[:, 0], arr[:, 1], ls="-", color=col, lw=0.38, alpha=0.92, zorder=4)
-        ax.plot(
+            axL.fill(arr[:, 0], arr[:, 1], facecolor=col, alpha=0.09, zorder=3)
+            axL.plot(arr[:, 0], arr[:, 1], ls="-", color=col, lw=0.40, alpha=0.92, zorder=4)
+        axL.plot(
             item["best_kTe"], item["best_tau"],
-            marker=st["marker"], color=col, mec="black", mew=0.28,
-            ms=st["ms"] - 0.5, zorder=5,
+            marker=st["marker"], color=col, mec="black", mew=0.30,
+            ms=st["ms"] - 0.3, zorder=5,
         )
 
-    ax.errorbar(
+    axL.errorbar(
         [105.0], [0.25], xerr=[18.0], yerr=[0.06],
         fmt="*", color="#d62728", mec="black", mew=0.3,
-        ms=4.6, elinewidth=0.7, capsize=1.3, zorder=6,
+        ms=4.8, elinewidth=0.75, capsize=1.3, zorder=6,
     )
 
-    ax.set_xscale("log")
-    ax.set_yscale("log")
-    ax.set_xlim(9.5, 580.0)
-    ax.set_ylim(0.012, 6.8)
-    ax.set_xlabel(r"$kT_{\rm e}\ (\mathrm{keV})$")
-    ax.set_ylabel(r"$\tau_{\rm T}$")
+    axL.set_xscale("log")
+    axL.set_yscale("log")
+    axL.set_xlim(10.0, 500.0)
+    axL.set_ylim(0.012, 6.8)
+    axL.set_xlabel(r"$kT_{\rm e}\ (\mathrm{keV})$")
+    axL.set_ylabel(r"$\tau_{\rm T}$")
 
     handles = [
-        Line2D([0], [0], marker="o", color="#3b528b", mec="black", mew=0.35, ms=3.0, lw=0.7, label="BLS1"),
-        Line2D([0], [0], marker="s", color="#2c728e", mec="black", mew=0.35, ms=2.9, lw=0.7, label="CLAGN"),
-        Line2D([0], [0], marker="D", color="#27ad81", mec="black", mew=0.35, ms=2.9, lw=0.7, label="Disputed"),
-        Line2D([0], [0], marker="^", color="#75d054", mec="black", mew=0.35, ms=3.2, ls="-", lw=0.7, label="Core NLS1"),
-        Line2D([0], [0], marker="*", color="#d62728", mec="black", mew=0.35, ms=5.0, ls="none", label="Ricci et al. (2018)"),
+        Line2D([0], [0], marker="o", color="#3b528b", mec="black", mew=0.35, ms=3.2, lw=0.7, label="BLS1"),
+        Line2D([0], [0], marker="s", color="#2c728e", mec="black", mew=0.35, ms=3.0, lw=0.7, label="CLAGN"),
+        Line2D([0], [0], marker="D", color="#27ad81", mec="black", mew=0.35, ms=3.0, lw=0.7, label="Disputed"),
+        Line2D([0], [0], marker="^", color="#75d054", mec="black", mew=0.35, ms=3.4, ls="-", lw=0.7, label="Core NLS1"),
+        Line2D([0], [0], marker="*", color="#d62728", mec="black", mew=0.35, ms=5.2, ls="none", label="Ricci et al. (2018)"),
     ]
-    leg_sym = ax.legend(handles=handles, loc="lower left", fontsize=7.6, frameon=True,
-                        facecolor="white", edgecolor="#cccccc", handlelength=1.25, borderpad=0.28, labelspacing=0.18)
-    ax.add_artist(leg_sym)
+    leg_sym = axL.legend(handles=handles, loc="lower left", fontsize=7.2, frameon=True,
+                         facecolor="white", edgecolor="#cccccc", handlelength=1.25, borderpad=0.26, labelspacing=0.18)
+    axL.add_artist(leg_sym)
 
-    y_handles = [Line2D([0], [0], color="#555555", ls=ls, lw=lw + 0.15, label=lbl) for _, ls, lw, lbl in y_specs]
-    ax.legend(handles=y_handles, loc="upper right", fontsize=7.6, frameon=True,
-              facecolor="white", edgecolor="#cccccc", handlelength=1.5, borderpad=0.28, labelspacing=0.18)
+    g_handles = [Line2D([0], [0], color="#555555", ls=ls, lw=lw + 0.15, label=lbl) for _, ls, lw, lbl in g_specs]
+    axL.legend(handles=g_handles, loc="upper right", fontsize=7.2, frameon=True,
+               facecolor="white", edgecolor="#cccccc", handlelength=1.5, borderpad=0.26, labelspacing=0.18)
 
     sm = ScalarMappable(norm=norm, cmap=cmap)
     sm.set_array(ledd_all)
     cb = fig.colorbar(sm, cax=cax)
     cb.set_label(r"$\lambda_{\rm Edd}$")
+
+    # Right panel: Gamma_{2-10} histogram (7 effective bins; NO vertical mean lines)
+    g_bins = np.arange(1.60, 2.301, 0.10)
+    mean_g_all, std_g_all = float(g_all.mean()), float(g_all.std(ddof=1))
+    mean_g_non, std_g_non = float(g_non.mean()), float(g_non.std(ddof=1))
+    axR.hist(
+        g_all, bins=g_bins, histtype="stepfilled", color="#b8c4d4", edgecolor="none", alpha=0.80, zorder=2,
+        label=rf"All ($\langle\Gamma\rangle={mean_g_all:.3f}$, $\sigma={std_g_all:.3f}$)",
+    )
+    axR.hist(
+        g_non, bins=g_bins, histtype="step", color="#1f5a99", ls="-", lw=2.3, zorder=4,
+        label=rf"Non-NLS1 ($\langle\Gamma\rangle={mean_g_non:.3f}$, $\sigma={std_g_non:.3f}$)",
+    )
+    axR.set_xlim(1.55, 2.35)
+    axR.set_ylim(0, 19.2)
+    axR.set_yticks([0, 3, 6, 9, 12, 15, 18])
+    axR.set_xlabel(r"$\Gamma_{2-10}$")
+    axR.set_ylabel("Number of AGNs")
+    axR.legend(loc="upper right", fontsize=7.8, frameon=True, facecolor="white", edgecolor="#cccccc", borderpad=0.30)
 
     save_fig(fig, "fig1_kTe_tau_27sources")
 

@@ -6,18 +6,17 @@ Code, radiative-transfer maps, and spectral/Bayesian analysis products for testi
 
 Start directly in the browser on GitHub or locally with Jupyter:
 
-1. **[`notebooks/01_main_results_and_diagnostics.ipynb`](notebooks/01_main_results_and_diagnostics.ipynb)**
+1. **[`main.ipynb`](main.ipynb)**
    Complete walkthrough of all main paper figures (**Figs. 1–7**, **Fig. B1**), summary tables, and all supplementary/diagnostic sensitivity tests (including multi-prior HBM marginals, $\Gamma_{2-10}$ contours, Vasudevan & Fabian 2007 comparisons, Scheme A vs Scheme B contour checks, pair-balance PS96 benchmarks, $kT_{\rm bb}=5$ vs $10\,\mathrm{eV}$ seed checks, and neutral `reflect` vs ionized `ireflect` across seven $(T_{\rm disc},\,\xi)$ cases).
-2. **[`notebooks/02_source_regions_and_multiepoch_fits.ipynb`](notebooks/02_source_regions_and_multiepoch_fits.ipynb)**
+2. **[`source_regions_and_multiepoch_fits.ipynb`](source_regions_and_multiepoch_fits.ipynb)**
    Source-by-source gallery for all **27 primary Seyfert 1 AGNs**: observation logs, approved source/background extraction regions across all **117 pointed observations** (**240 detector groups**: 76 *NuSTAR*, 29 *XMM--Newton*, 12 *Suzaku*), multi-epoch broadband unfolded `compPSc` spectral fits and residuals, and exact 2D $(kT_{\rm e},\,\tau_{\rm T})$ $1\sigma$ contours.
 
 ## Repository Structure
 
 ```text
 seyfert-patchy-corona/
-├── notebooks/
-│   ├── 01_main_results_and_diagnostics.ipynb
-│   └── 02_source_regions_and_multiepoch_fits.ipynb
+├── main.ipynb                                   # Main results, Figs. 1-7, Fig. B1 & diagnostics
+├── source_regions_and_multiepoch_fits.ipynb     # 27-source regions, multi-epoch fits & 1sigma contours
 ├── data/
 │   ├── sample27_classification_and_groups.csv   # 27-source master table & optical classes
 │   ├── contours_1sigma_summary.csv              # Exact 1sigma kTe, tau_T, y_slab intervals
@@ -50,7 +49,7 @@ seyfert-patchy-corona/
 git clone https://github.com/XU-Haichao/seyfert-patchy-corona.git
 cd seyfert-patchy-corona
 pip install -r requirements.txt
-jupyter notebook notebooks/
+jupyter notebook main.ipynb
 ```
 
 ## Key Data Highlights

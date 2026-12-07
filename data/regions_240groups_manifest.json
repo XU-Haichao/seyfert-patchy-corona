@@ -1,0 +1,2436 @@
+{
+  "total_sources": 27,
+  "total_pointed_groups": 240,
+  "sources": [
+    {
+      "index": 0,
+      "source": "1H 0419-577",
+      "dir_name": "00_1H_0419-577",
+      "n_epochs": 3,
+      "n_pointed_groups": 6,
+      "contact_sheet": "figures/regions/00_1H_0419-577_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101039002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2015-06-03",
+          "exposure_s": 169462.5,
+          "source_png": "reproduction/region_audit/reviewed78/60101039002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101039002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2015-06-03",
+          "exposure_s": 169147.4,
+          "source_png": "reproduction/region_audit/reviewed78/60101039002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60402006002",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2018-05-15",
+          "exposure_s": 64216.1,
+          "source_png": "reproduction/region_audit/reviewed78/60402006002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60402006002",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2018-05-15",
+          "exposure_s": 64014.9,
+          "source_png": "reproduction/region_audit/reviewed78/60402006002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60402006004",
+          "instrument": "FPMA",
+          "epoch": 2,
+          "date_obs": "2018-11-13",
+          "exposure_s": 48272.9,
+          "source_png": "reproduction/region_audit/reviewed78/60402006004/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60402006004",
+          "instrument": "FPMB",
+          "epoch": 2,
+          "date_obs": "2018-11-13",
+          "exposure_s": 48037.3,
+          "source_png": "reproduction/region_audit/reviewed78/60402006004/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "source": "2MASX J11454045-1827149",
+      "dir_name": "01_2MASX_J11454045-1827149",
+      "n_epochs": 5,
+      "n_pointed_groups": 10,
+      "contact_sheet": "figures/regions/01_2MASX_J11454045-1827149_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302002002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2017-12-16",
+          "exposure_s": 20959.8,
+          "source_png": "reproduction/region_audit/reviewed78/60302002002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302002002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2017-12-16",
+          "exposure_s": 20907.8,
+          "source_png": "reproduction/region_audit/reviewed78/60302002002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302002004",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2017-12-18",
+          "exposure_s": 20837.6,
+          "source_png": "reproduction/region_audit/reviewed78/60302002004/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302002004",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2017-12-18",
+          "exposure_s": 20781.8,
+          "source_png": "reproduction/region_audit/reviewed78/60302002004/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302002006",
+          "instrument": "FPMA",
+          "epoch": 2,
+          "date_obs": "2017-12-20",
+          "exposure_s": 23096.4,
+          "source_png": "reproduction/region_audit/reviewed78/60302002006/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302002006",
+          "instrument": "FPMB",
+          "epoch": 2,
+          "date_obs": "2017-12-20",
+          "exposure_s": 23042.1,
+          "source_png": "reproduction/region_audit/reviewed78/60302002006/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302002008",
+          "instrument": "FPMA",
+          "epoch": 3,
+          "date_obs": "2017-12-22",
+          "exposure_s": 20715.6,
+          "source_png": "reproduction/region_audit/reviewed78/60302002008/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302002008",
+          "instrument": "FPMB",
+          "epoch": 3,
+          "date_obs": "2017-12-22",
+          "exposure_s": 20662.8,
+          "source_png": "reproduction/region_audit/reviewed78/60302002008/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302002010",
+          "instrument": "FPMA",
+          "epoch": 4,
+          "date_obs": "2017-12-24",
+          "exposure_s": 22378.5,
+          "source_png": "reproduction/region_audit/reviewed78/60302002010/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302002010",
+          "instrument": "FPMB",
+          "epoch": 4,
+          "date_obs": "2017-12-24",
+          "exposure_s": 22317.1,
+          "source_png": "reproduction/region_audit/reviewed78/60302002010/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "source": "2MASXi J1802473-145454",
+      "dir_name": "02_2MASXi_J1802473-145454",
+      "n_epochs": 1,
+      "n_pointed_groups": 2,
+      "contact_sheet": "figures/regions/02_2MASXi_J1802473-145454_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60160680002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2016-05-01",
+          "exposure_s": 19957.5,
+          "source_png": "reproduction/region_audit/reviewed78/60160680002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60160680002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2016-05-01",
+          "exposure_s": 19941.6,
+          "source_png": "reproduction/region_audit/reviewed78/60160680002/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "source": "Ark 120",
+      "dir_name": "03_Ark_120",
+      "n_epochs": 4,
+      "n_pointed_groups": 11,
+      "contact_sheet": "figures/regions/03_Ark_120_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001044002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2013-02-18",
+          "exposure_s": 55325.9,
+          "source_png": "reproduction/region_audit/reviewed78/60001044002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001044002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2013-02-18",
+          "exposure_s": 55259.6,
+          "source_png": "reproduction/region_audit/reviewed78/60001044002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001044004",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2014-03-22",
+          "exposure_s": 65452.5,
+          "source_png": "reproduction/region_audit/reviewed78/60001044004/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001044004",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2014-03-22",
+          "exposure_s": 65306.1,
+          "source_png": "reproduction/region_audit/reviewed78/60001044004/B/regions.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0721600401",
+          "instrument": "EMOS1",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 116322.6,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Ark 120__P0721600401M1S001SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0721600401",
+          "instrument": "EMOS2",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 116137.8,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Ark 120__P0721600401M2S002SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0721600401",
+          "instrument": "EPN",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 85634.5,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Ark 120__P0721600401PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0147190101",
+          "instrument": "EPN",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 76133.9,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Ark 120__P0147190101PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702014010",
+          "instrument": "XIS0",
+          "epoch": 3,
+          "date_obs": "2007-04-01",
+          "exposure_s": 71043.7,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Ark 120__ae702014010xi0_0_3x3n066a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702014010",
+          "instrument": "XIS1",
+          "epoch": 3,
+          "date_obs": "2007-04-01",
+          "exposure_s": 71043.7,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Ark 120__ae702014010xi1_0_3x3n069b_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702014010",
+          "instrument": "XIS3",
+          "epoch": 3,
+          "date_obs": "2007-04-01",
+          "exposure_s": 71043.7,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Ark 120__ae702014010xi3_0_3x3n066a_cl.png"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "source": "Fairall 9",
+      "dir_name": "04_Fairall_9",
+      "n_epochs": 2,
+      "n_pointed_groups": 6,
+      "contact_sheet": "figures/regions/04_Fairall_9_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001130002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2014-05-09",
+          "exposure_s": 49204.7,
+          "source_png": "reproduction/region_audit/first78_regions/60001130002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001130002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2014-05-09",
+          "exposure_s": 49083.9,
+          "source_png": "reproduction/region_audit/reviewed78/60001130002/B/regions.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0741330101",
+          "instrument": "EMOS1",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 6728.1,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Fairall 9__P0741330101M1S002SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0741330101",
+          "instrument": "EPN",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 5210.4,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Fairall 9__P0741330101PNS001SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001130003",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2014-05-09",
+          "exposure_s": 93834.7,
+          "source_png": "reproduction/region_audit/reviewed78/60001130003/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001130003",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2014-05-09",
+          "exposure_s": 93623.0,
+          "source_png": "reproduction/region_audit/reviewed78/60001130003/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "source": "IC 4329A",
+      "dir_name": "05_IC_4329A",
+      "n_epochs": 8,
+      "n_pointed_groups": 19,
+      "contact_sheet": "figures/regions/05_IC_4329A_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001045002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2012-08-12",
+          "exposure_s": 162390.3,
+          "source_png": "reproduction/region_audit/reviewed78/60001045002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001045002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2012-08-12",
+          "exposure_s": 158990.8,
+          "source_png": "reproduction/region_audit/first78_regions/60001045002/B/regions.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0101040401",
+          "instrument": "EPN",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 1283.2,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/IC 4329A__P0101040401PNS003SRSPEC0001__candidate_low_counts.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0147440101",
+          "instrument": "EPN",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 83754.6,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/IC 4329A__P0147440101PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702113010",
+          "instrument": "XIS0",
+          "epoch": 3,
+          "date_obs": "2007-08-01",
+          "exposure_s": 19880.7,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/IC 4329A__ae702113010xi0_0_3x3n066a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702113010",
+          "instrument": "XIS1",
+          "epoch": 3,
+          "date_obs": "2007-08-01",
+          "exposure_s": 19880.7,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/IC 4329A__ae702113010xi1_0_3x3n069b_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702113010",
+          "instrument": "XIS3",
+          "epoch": 3,
+          "date_obs": "2007-08-01",
+          "exposure_s": 19880.7,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/IC 4329A__ae702113010xi3_0_3x3n066a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702113020",
+          "instrument": "XIS0",
+          "epoch": 4,
+          "date_obs": "2007-08-06",
+          "exposure_s": 24281.0,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/IC 4329A__ae702113020xi0_0_3x3n066a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702113020",
+          "instrument": "XIS1",
+          "epoch": 4,
+          "date_obs": "2007-08-06",
+          "exposure_s": 24281.0,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/IC 4329A__ae702113020xi1_0_3x3n069b_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702113020",
+          "instrument": "XIS3",
+          "epoch": 4,
+          "date_obs": "2007-08-06",
+          "exposure_s": 24281.0,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/IC 4329A__ae702113020xi3_0_3x3n066a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702113030",
+          "instrument": "XIS0",
+          "epoch": 5,
+          "date_obs": "2007-08-11",
+          "exposure_s": 19662.2,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/IC 4329A__ae702113030xi0_0_3x3n066a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702113030",
+          "instrument": "XIS1",
+          "epoch": 5,
+          "date_obs": "2007-08-11",
+          "exposure_s": 19662.2,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/IC 4329A__ae702113030xi1_0_3x3n069b_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702113030",
+          "instrument": "XIS3",
+          "epoch": 5,
+          "date_obs": "2007-08-11",
+          "exposure_s": 19662.2,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/IC 4329A__ae702113030xi3_0_3x3n066a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702113040",
+          "instrument": "XIS0",
+          "epoch": 6,
+          "date_obs": "2007-08-16",
+          "exposure_s": 20398.0,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/IC 4329A__ae702113040xi0_0_3x3n066a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702113040",
+          "instrument": "XIS1",
+          "epoch": 6,
+          "date_obs": "2007-08-16",
+          "exposure_s": 20398.0,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/IC 4329A__ae702113040xi1_0_3x3n069b_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702113040",
+          "instrument": "XIS3",
+          "epoch": 6,
+          "date_obs": "2007-08-16",
+          "exposure_s": 20398.0,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/IC 4329A__ae702113040xi3_0_3x3n066a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702113050",
+          "instrument": "XIS0",
+          "epoch": 7,
+          "date_obs": "2007-08-21",
+          "exposure_s": 12094.4,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/IC 4329A__ae702113050xi0_0_3x3n066a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702113050",
+          "instrument": "XIS1",
+          "epoch": 7,
+          "date_obs": "2007-08-21",
+          "exposure_s": 12094.4,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/IC 4329A__ae702113050xi1_0_3x3n069b_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702113050",
+          "instrument": "XIS3",
+          "epoch": 7,
+          "date_obs": "2007-08-21",
+          "exposure_s": 12094.4,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/IC 4329A__ae702113050xi3_0_3x3n066a_cl.png"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "source": "MCG +04-22-042",
+      "dir_name": "06_MCG_+04-22-042",
+      "n_epochs": 2,
+      "n_pointed_groups": 4,
+      "contact_sheet": "figures/regions/06_MCG_+04-22-042_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60061092002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2012-12-26",
+          "exposure_s": 18845.5,
+          "source_png": "reproduction/region_audit/reviewed78/60061092002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60061092002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2012-12-26",
+          "exposure_s": 18827.2,
+          "source_png": "reproduction/region_audit/reviewed78/60061092002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60602018002",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2020-06-04",
+          "exposure_s": 42960.3,
+          "source_png": "reproduction/region_audit/reviewed78/60602018002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60602018002",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2020-06-04",
+          "exposure_s": 42611.3,
+          "source_png": "reproduction/region_audit/reviewed78/60602018002/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "source": "MR 2251-178",
+      "dir_name": "07_MR_2251-178",
+      "n_epochs": 2,
+      "n_pointed_groups": 7,
+      "contact_sheet": "figures/regions/07_MR_2251-178_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60102025002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2015-05-18",
+          "exposure_s": 23111.7,
+          "source_png": "reproduction/region_audit/reviewed78/60102025002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60102025002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2015-05-18",
+          "exposure_s": 23048.2,
+          "source_png": "reproduction/region_audit/reviewed78/60102025002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60102025004",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2015-06-17",
+          "exposure_s": 23184.8,
+          "source_png": "reproduction/region_audit/reviewed78/60102025004/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60102025004",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2015-06-17",
+          "exposure_s": 23136.0,
+          "source_png": "reproduction/region_audit/reviewed78/60102025004/B/regions.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0763920601",
+          "instrument": "EMOS1",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 24136.2,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/MR 2251-178__P0763920601M1S004SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0763920601",
+          "instrument": "EMOS2",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 23853.7,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/MR 2251-178__P0763920601M2S005SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0763920601",
+          "instrument": "EPN",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 16690.2,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/MR 2251-178__P0763920601PNS006SRSPEC0001__candidate.png"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "source": "Mrk 110",
+      "dir_name": "08_Mrk_110",
+      "n_epochs": 3,
+      "n_pointed_groups": 6,
+      "contact_sheet": "figures/regions/08_Mrk_110_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60201025002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2017-01-23",
+          "exposure_s": 184563.0,
+          "source_png": "reproduction/region_audit/reviewed78/60201025002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60201025002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2017-01-23",
+          "exposure_s": 184296.1,
+          "source_png": "reproduction/region_audit/reviewed78/60201025002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60502022002",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2019-11-16",
+          "exposure_s": 86771.5,
+          "source_png": "reproduction/region_audit/reviewed78/60502022002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60502022002",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2019-11-16",
+          "exposure_s": 86195.4,
+          "source_png": "reproduction/region_audit/reviewed78/60502022002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60502022004",
+          "instrument": "FPMA",
+          "epoch": 2,
+          "date_obs": "2020-04-05",
+          "exposure_s": 88674.2,
+          "source_png": "reproduction/region_audit/reviewed78/60502022004/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60502022004",
+          "instrument": "FPMB",
+          "epoch": 2,
+          "date_obs": "2020-04-05",
+          "exposure_s": 87878.4,
+          "source_png": "reproduction/region_audit/reviewed78/60502022004/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "source": "Mrk 1148",
+      "dir_name": "09_Mrk_1148",
+      "n_epochs": 1,
+      "n_pointed_groups": 5,
+      "contact_sheet": "figures/regions/09_Mrk_1148_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60160028002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2018-01-14",
+          "exposure_s": 22087.1,
+          "source_png": "reproduction/region_audit/reviewed78/60160028002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60160028002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2018-01-14",
+          "exposure_s": 22042.7,
+          "source_png": "reproduction/region_audit/reviewed78/60160028002/B/regions.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0801890301",
+          "instrument": "EMOS1",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 4495.8,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 1148__P0801890301M1S001SRSPEC0001__candidate_low_counts.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0801890301",
+          "instrument": "EMOS2",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 4180.0,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 1148__P0801890301M2S002SRSPEC0001__candidate_low_counts.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0801890301",
+          "instrument": "EPN",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 8892.8,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 1148__P0801890301PNS003SRSPEC0001__candidate.png"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "source": "Mrk 279",
+      "dir_name": "10_Mrk_279",
+      "n_epochs": 2,
+      "n_pointed_groups": 4,
+      "contact_sheet": "figures/regions/10_Mrk_279_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60160562002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2019-10-29",
+          "exposure_s": 27275.3,
+          "source_png": "reproduction/region_audit/reviewed78/60160562002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60160562002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2019-10-29",
+          "exposure_s": 27074.1,
+          "source_png": "reproduction/region_audit/reviewed78/60160562002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60601011004",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2020-08-05",
+          "exposure_s": 200632.3,
+          "source_png": "reproduction/region_audit/first78_regions/60601011004/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60601011004",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2020-08-05",
+          "exposure_s": 198858.2,
+          "source_png": "reproduction/region_audit/reviewed78/60601011004/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "source": "Mrk 509",
+      "dir_name": "11_Mrk_509",
+      "n_epochs": 16,
+      "n_pointed_groups": 29,
+      "contact_sheet": "figures/regions/11_Mrk_509_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101043002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2015-04-29",
+          "exposure_s": 165885.4,
+          "source_png": "reproduction/region_audit/reviewed78/60101043002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101043002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2015-04-29",
+          "exposure_s": 165502.6,
+          "source_png": "reproduction/region_audit/reviewed78/60101043002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101043004",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2015-06-02",
+          "exposure_s": 36473.7,
+          "source_png": "reproduction/region_audit/reviewed78/60101043004/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101043004",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2015-06-02",
+          "exposure_s": 36389.0,
+          "source_png": "reproduction/region_audit/reviewed78/60101043004/B/regions.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0306090201",
+          "instrument": "EPN",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 59809.7,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 509__P0306090201PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0306090301",
+          "instrument": "EPN",
+          "epoch": 3,
+          "date_obs": "",
+          "exposure_s": 32432.2,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 509__P0306090301PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0306090401",
+          "instrument": "EPN",
+          "epoch": 4,
+          "date_obs": "",
+          "exposure_s": 48623.4,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 509__P0306090401PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "701093010",
+          "instrument": "XIS0",
+          "epoch": 4,
+          "date_obs": "2006-04-25",
+          "exposure_s": 23351.4,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Mrk 509__ae701093010xi0_0_3x3n000a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "701093010",
+          "instrument": "XIS1",
+          "epoch": 4,
+          "date_obs": "2006-04-25",
+          "exposure_s": 23351.4,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Mrk 509__ae701093010xi1_0_3x3n001b_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "701093010",
+          "instrument": "XIS2",
+          "epoch": 4,
+          "date_obs": "2006-04-25",
+          "exposure_s": 23367.4,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Mrk 509__ae701093010xi2_0_3x3n000a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "701093010",
+          "instrument": "XIS3",
+          "epoch": 4,
+          "date_obs": "2006-04-25",
+          "exposure_s": 23367.4,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Mrk 509__ae701093010xi3_0_3x3n000a_cl.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0601390201",
+          "instrument": "EPN",
+          "epoch": 5,
+          "date_obs": "",
+          "exposure_s": 40025.2,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 509__P0601390201PNU002SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0601390301",
+          "instrument": "EPN",
+          "epoch": 6,
+          "date_obs": "",
+          "exposure_s": 44404.0,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 509__P0601390301PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0601390501",
+          "instrument": "EPN",
+          "epoch": 7,
+          "date_obs": "",
+          "exposure_s": 42372.5,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 509__P0601390501PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0601390601",
+          "instrument": "EPN",
+          "epoch": 8,
+          "date_obs": "",
+          "exposure_s": 43703.0,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 509__P0601390601PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0601390701",
+          "instrument": "EPN",
+          "epoch": 9,
+          "date_obs": "",
+          "exposure_s": 43849.8,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 509__P0601390701PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0601390901",
+          "instrument": "EPN",
+          "epoch": 10,
+          "date_obs": "",
+          "exposure_s": 42348.4,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 509__P0601390901PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0601391001",
+          "instrument": "EPN",
+          "epoch": 11,
+          "date_obs": "",
+          "exposure_s": 45584.5,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 509__P0601391001PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0601391101",
+          "instrument": "EPN",
+          "epoch": 12,
+          "date_obs": "",
+          "exposure_s": 43701.8,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 509__P0601391101PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "701093020",
+          "instrument": "XIS0",
+          "epoch": 13,
+          "date_obs": "2006-10-14",
+          "exposure_s": 20131.5,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Mrk 509__ae701093020xi0_0_3x3n000a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "701093020",
+          "instrument": "XIS1",
+          "epoch": 13,
+          "date_obs": "2006-10-14",
+          "exposure_s": 20099.5,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Mrk 509__ae701093020xi1_0_3x3n001b_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "701093020",
+          "instrument": "XIS2",
+          "epoch": 13,
+          "date_obs": "2006-10-14",
+          "exposure_s": 20123.5,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Mrk 509__ae701093020xi2_0_3x3n000a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "701093020",
+          "instrument": "XIS3",
+          "epoch": 13,
+          "date_obs": "2006-10-14",
+          "exposure_s": 20131.5,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Mrk 509__ae701093020xi3_0_3x3n000a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "701093030",
+          "instrument": "XIS0",
+          "epoch": 14,
+          "date_obs": "2006-11-15",
+          "exposure_s": 22778.3,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Mrk 509__ae701093030xi0_0_3x3n000a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "701093030",
+          "instrument": "XIS1",
+          "epoch": 14,
+          "date_obs": "2006-11-15",
+          "exposure_s": 22778.3,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Mrk 509__ae701093030xi1_0_3x3n001b_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "701093030",
+          "instrument": "XIS3",
+          "epoch": 14,
+          "date_obs": "2006-11-15",
+          "exposure_s": 22778.3,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Mrk 509__ae701093030xi3_0_3x3n000a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "701093040",
+          "instrument": "XIS0",
+          "epoch": 15,
+          "date_obs": "2006-11-27",
+          "exposure_s": 27094.2,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Mrk 509__ae701093040xi0_0_3x3n000a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "701093040",
+          "instrument": "XIS1",
+          "epoch": 15,
+          "date_obs": "2006-11-27",
+          "exposure_s": 27094.2,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Mrk 509__ae701093040xi1_0_3x3n001b_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "701093040",
+          "instrument": "XIS3",
+          "epoch": 15,
+          "date_obs": "2006-11-27",
+          "exposure_s": 27094.2,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/Mrk 509__ae701093040xi3_0_3x3n000a_cl.png"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "source": "Mrk 766",
+      "dir_name": "12_Mrk_766",
+      "n_epochs": 2,
+      "n_pointed_groups": 7,
+      "contact_sheet": "figures/regions/12_Mrk_766_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001048002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2015-01-24",
+          "exposure_s": 90172.7,
+          "source_png": "reproduction/region_audit/reviewed78/60001048002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001048002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2015-01-24",
+          "exposure_s": 90041.6,
+          "source_png": "reproduction/region_audit/reviewed78/60001048002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101022002",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2015-07-05",
+          "exposure_s": 23565.0,
+          "source_png": "reproduction/region_audit/reviewed78/60101022002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101022002",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2015-07-05",
+          "exposure_s": 23525.9,
+          "source_png": "reproduction/region_audit/reviewed78/60101022002/B/regions.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0763790401",
+          "instrument": "EMOS1",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 27443.2,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 766__P0763790401M1S009SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0763790401",
+          "instrument": "EMOS2",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 27426.8,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 766__P0763790401M2S010SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0763790401",
+          "instrument": "EPN",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 19712.1,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 766__P0763790401PNS011SRSPEC0001__candidate.png"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "source": "Mrk 915",
+      "dir_name": "13_Mrk_915",
+      "n_epochs": 3,
+      "n_pointed_groups": 9,
+      "contact_sheet": "figures/regions/13_Mrk_915_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002060002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2014-12-02",
+          "exposure_s": 52977.3,
+          "source_png": "reproduction/region_audit/reviewed78/60002060002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002060002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2014-12-02",
+          "exposure_s": 52866.6,
+          "source_png": "reproduction/region_audit/reviewed78/60002060002/B/regions.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0744490401",
+          "instrument": "EMOS1",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 102376.1,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 915__P0744490401M1S016SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0744490401",
+          "instrument": "EMOS2",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 105226.5,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 915__P0744490401M2S002SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0744490401",
+          "instrument": "EPN",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 84009.0,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 915__P0744490401PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002060004",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2014-12-07",
+          "exposure_s": 54248.5,
+          "source_png": "reproduction/region_audit/reviewed78/60002060004/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002060004",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2014-12-07",
+          "exposure_s": 54140.1,
+          "source_png": "reproduction/region_audit/reviewed78/60002060004/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002060006",
+          "instrument": "FPMA",
+          "epoch": 2,
+          "date_obs": "2014-12-12",
+          "exposure_s": 50678.2,
+          "source_png": "reproduction/region_audit/reviewed78/60002060006/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002060006",
+          "instrument": "FPMB",
+          "epoch": 2,
+          "date_obs": "2014-12-12",
+          "exposure_s": 50574.4,
+          "source_png": "reproduction/region_audit/reviewed78/60002060006/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "source": "Mrk 926",
+      "dir_name": "14_Mrk_926",
+      "n_epochs": 2,
+      "n_pointed_groups": 7,
+      "contact_sheet": "figures/regions/14_Mrk_926_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60201029002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2016-11-21",
+          "exposure_s": 106201.4,
+          "source_png": "reproduction/region_audit/reviewed78/60201029002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60201029002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2016-11-21",
+          "exposure_s": 105946.1,
+          "source_png": "reproduction/region_audit/reviewed78/60201029002/B/regions.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0790640101",
+          "instrument": "EMOS1",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 10486.6,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 926__P0790640101M1U002SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0790640101",
+          "instrument": "EMOS2",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 9294.4,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 926__P0790640101M2U002SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0790640101",
+          "instrument": "EPN",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 7447.5,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/Mrk 926__P0790640101PNU002SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60761009002",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2021-07-04",
+          "exposure_s": 16688.4,
+          "source_png": "reproduction/region_audit/reviewed78/60761009002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60761009002",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2021-07-04",
+          "exposure_s": 16521.2,
+          "source_png": "reproduction/region_audit/reviewed78/60761009002/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "source": "NGC 1566",
+      "dir_name": "15_NGC_1566",
+      "n_epochs": 2,
+      "n_pointed_groups": 4,
+      "contact_sheet": "figures/regions/15_NGC_1566_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "80301601002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2018-06-26",
+          "exposure_s": 56835.7,
+          "source_png": "reproduction/region_audit/reviewed78/80301601002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "80301601002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2018-06-26",
+          "exposure_s": 56581.1,
+          "source_png": "reproduction/region_audit/reviewed78/80301601002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "80401601002",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2018-10-04",
+          "exposure_s": 75394.7,
+          "source_png": "reproduction/region_audit/reviewed78/80401601002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "80401601002",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2018-10-04",
+          "exposure_s": 75018.1,
+          "source_png": "reproduction/region_audit/reviewed78/80401601002/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "source": "NGC 3227",
+      "dir_name": "16_NGC_3227",
+      "n_epochs": 7,
+      "n_pointed_groups": 17,
+      "contact_sheet": "figures/regions/16_NGC_3227_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60202002002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2016-11-09",
+          "exposure_s": 49799.8,
+          "source_png": "reproduction/region_audit/reviewed78/60202002002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60202002002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2016-11-09",
+          "exposure_s": 49670.2,
+          "source_png": "reproduction/region_audit/reviewed78/60202002002/B/regions.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0782520201",
+          "instrument": "EMOS1",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 49215.3,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/NGC 3227__P0782520201M1S001SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0782520201",
+          "instrument": "EMOS2",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 18930.4,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/NGC 3227__P0782520201M2U002SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0782520201",
+          "instrument": "EPN",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 36347.9,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/NGC 3227__P0782520201PNS005SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60202002004",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2016-11-25",
+          "exposure_s": 42457.1,
+          "source_png": "reproduction/region_audit/reviewed78/60202002004/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60202002004",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2016-11-25",
+          "exposure_s": 42366.4,
+          "source_png": "reproduction/region_audit/reviewed78/60202002004/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60202002006",
+          "instrument": "FPMA",
+          "epoch": 2,
+          "date_obs": "2016-11-29",
+          "exposure_s": 39685.4,
+          "source_png": "reproduction/region_audit/reviewed78/60202002006/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60202002006",
+          "instrument": "FPMB",
+          "epoch": 2,
+          "date_obs": "2016-11-29",
+          "exposure_s": 39577.9,
+          "source_png": "reproduction/region_audit/reviewed78/60202002006/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60202002008",
+          "instrument": "FPMA",
+          "epoch": 3,
+          "date_obs": "2016-12-01",
+          "exposure_s": 41812.0,
+          "source_png": "reproduction/region_audit/reviewed78/60202002008/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60202002008",
+          "instrument": "FPMB",
+          "epoch": 3,
+          "date_obs": "2016-12-01",
+          "exposure_s": 41704.3,
+          "source_png": "reproduction/region_audit/reviewed78/60202002008/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60202002010",
+          "instrument": "FPMA",
+          "epoch": 4,
+          "date_obs": "2016-12-05",
+          "exposure_s": 40887.5,
+          "source_png": "reproduction/region_audit/reviewed78/60202002010/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60202002010",
+          "instrument": "FPMB",
+          "epoch": 4,
+          "date_obs": "2016-12-05",
+          "exposure_s": 40780.2,
+          "source_png": "reproduction/region_audit/reviewed78/60202002010/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60202002012",
+          "instrument": "FPMA",
+          "epoch": 5,
+          "date_obs": "2016-12-09",
+          "exposure_s": 39277.1,
+          "source_png": "reproduction/region_audit/reviewed78/60202002012/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60202002012",
+          "instrument": "FPMB",
+          "epoch": 5,
+          "date_obs": "2016-12-09",
+          "exposure_s": 39176.6,
+          "source_png": "reproduction/region_audit/reviewed78/60202002012/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60202002014",
+          "instrument": "FPMA",
+          "epoch": 6,
+          "date_obs": "2017-01-21",
+          "exposure_s": 47602.5,
+          "source_png": "reproduction/region_audit/reviewed78/60202002014/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60202002014",
+          "instrument": "FPMB",
+          "epoch": 6,
+          "date_obs": "2017-01-21",
+          "exposure_s": 47479.0,
+          "source_png": "reproduction/region_audit/reviewed78/60202002014/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "source": "NGC 3783",
+      "dir_name": "17_NGC_3783",
+      "n_epochs": 4,
+      "n_pointed_groups": 8,
+      "contact_sheet": "figures/regions/17_NGC_3783_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101110002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2016-08-22",
+          "exposure_s": 41264.7,
+          "source_png": "reproduction/region_audit/reviewed78/60101110002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101110002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2016-08-22",
+          "exposure_s": 41211.8,
+          "source_png": "reproduction/region_audit/reviewed78/60101110002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101110004",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2016-08-24",
+          "exposure_s": 42427.6,
+          "source_png": "reproduction/region_audit/reviewed78/60101110004/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101110004",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2016-08-24",
+          "exposure_s": 42361.2,
+          "source_png": "reproduction/region_audit/reviewed78/60101110004/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "80202006002",
+          "instrument": "FPMA",
+          "epoch": 2,
+          "date_obs": "2016-12-11",
+          "exposure_s": 25657.0,
+          "source_png": "reproduction/region_audit/reviewed78/80202006002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "80202006002",
+          "instrument": "FPMB",
+          "epoch": 2,
+          "date_obs": "2016-12-11",
+          "exposure_s": 25549.9,
+          "source_png": "reproduction/region_audit/reviewed78/80202006002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "80202006004",
+          "instrument": "FPMA",
+          "epoch": 3,
+          "date_obs": "2016-12-21",
+          "exposure_s": 25366.7,
+          "source_png": "reproduction/region_audit/reviewed78/80202006004/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "80202006004",
+          "instrument": "FPMB",
+          "epoch": 3,
+          "date_obs": "2016-12-21",
+          "exposure_s": 25305.1,
+          "source_png": "reproduction/region_audit/reviewed78/80202006004/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "source": "NGC 4051",
+      "dir_name": "18_NGC_4051",
+      "n_epochs": 1,
+      "n_pointed_groups": 2,
+      "contact_sheet": "figures/regions/18_NGC_4051_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60401009002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2018-11-04",
+          "exposure_s": 311138.8,
+          "source_png": "reproduction/region_audit/first78_regions/60401009002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60401009002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2018-11-04",
+          "exposure_s": 309527.9,
+          "source_png": "reproduction/region_audit/reviewed78/60401009002/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "source": "NGC 4593",
+      "dir_name": "19_NGC_4593",
+      "n_epochs": 9,
+      "n_pointed_groups": 16,
+      "contact_sheet": "figures/regions/19_NGC_4593_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001149002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2014-12-29",
+          "exposure_s": 23316.7,
+          "source_png": "reproduction/region_audit/reviewed78/60001149002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001149002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2014-12-29",
+          "exposure_s": 23276.6,
+          "source_png": "reproduction/region_audit/reviewed78/60001149002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001149004",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2014-12-31",
+          "exposure_s": 21676.2,
+          "source_png": "reproduction/region_audit/reviewed78/60001149004/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001149004",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2014-12-31",
+          "exposure_s": 21644.2,
+          "source_png": "reproduction/region_audit/reviewed78/60001149004/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001149006",
+          "instrument": "FPMA",
+          "epoch": 2,
+          "date_obs": "2015-01-02",
+          "exposure_s": 21327.7,
+          "source_png": "reproduction/region_audit/reviewed78/60001149006/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001149006",
+          "instrument": "FPMB",
+          "epoch": 2,
+          "date_obs": "2015-01-02",
+          "exposure_s": 21281.9,
+          "source_png": "reproduction/region_audit/reviewed78/60001149006/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001149008",
+          "instrument": "FPMA",
+          "epoch": 3,
+          "date_obs": "2015-01-04",
+          "exposure_s": 23116.8,
+          "source_png": "reproduction/region_audit/reviewed78/60001149008/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001149008",
+          "instrument": "FPMB",
+          "epoch": 3,
+          "date_obs": "2015-01-04",
+          "exposure_s": 23072.7,
+          "source_png": "reproduction/region_audit/reviewed78/60001149008/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001149010",
+          "instrument": "FPMA",
+          "epoch": 4,
+          "date_obs": "2015-01-06",
+          "exposure_s": 21209.3,
+          "source_png": "reproduction/region_audit/reviewed78/60001149010/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001149010",
+          "instrument": "FPMB",
+          "epoch": 4,
+          "date_obs": "2015-01-06",
+          "exposure_s": 21174.7,
+          "source_png": "reproduction/region_audit/reviewed78/60001149010/B/regions.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0059830101",
+          "instrument": "EPN",
+          "epoch": 5,
+          "date_obs": "",
+          "exposure_s": 53248.3,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/NGC 4593__P0059830101PNU014SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0109970101",
+          "instrument": "EPN",
+          "epoch": 6,
+          "date_obs": "",
+          "exposure_s": 8794.8,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/NGC 4593__P0109970101PNS005SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0740920201",
+          "instrument": "EMOS1",
+          "epoch": 7,
+          "date_obs": "",
+          "exposure_s": 21115.5,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/NGC 4593__P0740920201M1S001SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702040010",
+          "instrument": "XIS0",
+          "epoch": 8,
+          "date_obs": "2007-12-15",
+          "exposure_s": 107028.4,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/NGC 4593__ae702040010xi0_0_3x3n066a_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702040010",
+          "instrument": "XIS1",
+          "epoch": 8,
+          "date_obs": "2007-12-15",
+          "exposure_s": 107028.4,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/NGC 4593__ae702040010xi1_0_3x3n069b_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702040010",
+          "instrument": "XIS3",
+          "epoch": 8,
+          "date_obs": "2007-12-15",
+          "exposure_s": 107028.4,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/NGC 4593__ae702040010xi3_0_3x3n066a_cl.png"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "source": "NGC 5548",
+      "dir_name": "20_NGC_5548",
+      "n_epochs": 5,
+      "n_pointed_groups": 10,
+      "contact_sheet": "figures/regions/20_NGC_5548_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002044002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2013-07-11",
+          "exposure_s": 24095.9,
+          "source_png": "reproduction/region_audit/reviewed78/60002044002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002044002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2013-07-11",
+          "exposure_s": 24050.9,
+          "source_png": "reproduction/region_audit/reviewed78/60002044002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002044003",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2013-07-12",
+          "exposure_s": 27271.9,
+          "source_png": "reproduction/region_audit/reviewed78/60002044003/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002044003",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2013-07-12",
+          "exposure_s": 27231.1,
+          "source_png": "reproduction/region_audit/reviewed78/60002044003/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002044005",
+          "instrument": "FPMA",
+          "epoch": 2,
+          "date_obs": "2013-07-23",
+          "exposure_s": 49521.0,
+          "source_png": "reproduction/region_audit/reviewed78/60002044005/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002044005",
+          "instrument": "FPMB",
+          "epoch": 2,
+          "date_obs": "2013-07-23",
+          "exposure_s": 49426.4,
+          "source_png": "reproduction/region_audit/first78_regions/60002044005/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002044006",
+          "instrument": "FPMA",
+          "epoch": 3,
+          "date_obs": "2013-09-10",
+          "exposure_s": 51459.7,
+          "source_png": "reproduction/region_audit/first78_regions/60002044006/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002044006",
+          "instrument": "FPMB",
+          "epoch": 3,
+          "date_obs": "2013-09-10",
+          "exposure_s": 51370.2,
+          "source_png": "reproduction/region_audit/reviewed78/60002044006/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002044008",
+          "instrument": "FPMA",
+          "epoch": 4,
+          "date_obs": "2013-12-20",
+          "exposure_s": 50102.1,
+          "source_png": "reproduction/region_audit/reviewed78/60002044008/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002044008",
+          "instrument": "FPMB",
+          "epoch": 4,
+          "date_obs": "2013-12-20",
+          "exposure_s": 50010.0,
+          "source_png": "reproduction/region_audit/reviewed78/60002044008/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "source": "NGC 6814",
+      "dir_name": "21_NGC_6814",
+      "n_epochs": 3,
+      "n_pointed_groups": 6,
+      "contact_sheet": "figures/regions/21_NGC_6814_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60201028002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2016-07-04",
+          "exposure_s": 148428.0,
+          "source_png": "reproduction/region_audit/reviewed78/60201028002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60201028002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2016-07-04",
+          "exposure_s": 148057.9,
+          "source_png": "reproduction/region_audit/reviewed78/60201028002/B/regions.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0550451801",
+          "instrument": "EPN",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 11083.3,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/NGC 6814__P0550451801PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "706032010",
+          "instrument": "XIS0",
+          "epoch": 2,
+          "date_obs": "2011-11-02",
+          "exposure_s": 32722.7,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/NGC 6814__ae706032010xi0_0_3x3n066l_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "706032010",
+          "instrument": "XIS1",
+          "epoch": 2,
+          "date_obs": "2011-11-02",
+          "exposure_s": 32715.2,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/NGC 6814__ae706032010xi1_0_3x3n130b_cl.png"
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "706032010",
+          "instrument": "XIS3",
+          "epoch": 2,
+          "date_obs": "2011-11-02",
+          "exposure_s": 32699.2,
+          "source_png": "reproduction/other_imaging/Suzaku\u5168\u90e8\u9009\u533a\u56fe_\u4ec5\u56fe\u7247/NGC 6814__ae706032010xi3_0_3x3n066a_cl.png"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "source": "NGC 7469",
+      "dir_name": "22_NGC_7469",
+      "n_epochs": 7,
+      "n_pointed_groups": 17,
+      "contact_sheet": "figures/regions/22_NGC_7469_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101001002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2015-06-12",
+          "exposure_s": 21579.3,
+          "source_png": "reproduction/region_audit/reviewed78/60101001002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101001002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2015-06-12",
+          "exposure_s": 21531.5,
+          "source_png": "reproduction/region_audit/reviewed78/60101001002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101001004",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2015-11-24",
+          "exposure_s": 20026.8,
+          "source_png": "reproduction/region_audit/reviewed78/60101001004/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101001004",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2015-11-24",
+          "exposure_s": 19987.0,
+          "source_png": "reproduction/region_audit/reviewed78/60101001004/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101001006",
+          "instrument": "FPMA",
+          "epoch": 2,
+          "date_obs": "2015-12-15",
+          "exposure_s": 22520.5,
+          "source_png": "reproduction/region_audit/reviewed78/60101001006/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101001006",
+          "instrument": "FPMB",
+          "epoch": 2,
+          "date_obs": "2015-12-15",
+          "exposure_s": 22479.5,
+          "source_png": "reproduction/region_audit/reviewed78/60101001006/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101001008",
+          "instrument": "FPMA",
+          "epoch": 3,
+          "date_obs": "2015-12-22",
+          "exposure_s": 23483.9,
+          "source_png": "reproduction/region_audit/reviewed78/60101001008/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101001008",
+          "instrument": "FPMB",
+          "epoch": 3,
+          "date_obs": "2015-12-22",
+          "exposure_s": 23427.1,
+          "source_png": "reproduction/region_audit/reviewed78/60101001008/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101001010",
+          "instrument": "FPMA",
+          "epoch": 4,
+          "date_obs": "2015-12-25",
+          "exposure_s": 20846.6,
+          "source_png": "reproduction/region_audit/reviewed78/60101001010/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101001010",
+          "instrument": "FPMB",
+          "epoch": 4,
+          "date_obs": "2015-12-25",
+          "exposure_s": 20799.8,
+          "source_png": "reproduction/region_audit/reviewed78/60101001010/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101001012",
+          "instrument": "FPMA",
+          "epoch": 5,
+          "date_obs": "2015-12-27",
+          "exposure_s": 20962.8,
+          "source_png": "reproduction/region_audit/reviewed78/60101001012/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101001012",
+          "instrument": "FPMB",
+          "epoch": 5,
+          "date_obs": "2015-12-27",
+          "exposure_s": 20927.1,
+          "source_png": "reproduction/region_audit/reviewed78/60101001012/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101001014",
+          "instrument": "FPMA",
+          "epoch": 6,
+          "date_obs": "2015-12-28",
+          "exposure_s": 23397.5,
+          "source_png": "reproduction/region_audit/reviewed78/60101001014/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101001014",
+          "instrument": "FPMB",
+          "epoch": 6,
+          "date_obs": "2015-12-28",
+          "exposure_s": 23355.3,
+          "source_png": "reproduction/region_audit/reviewed78/60101001014/B/regions.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0760350801",
+          "instrument": "EMOS1",
+          "epoch": 6,
+          "date_obs": "",
+          "exposure_s": 86211.7,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/NGC 7469__P0760350801M1S001SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0760350801",
+          "instrument": "EMOS2",
+          "epoch": 6,
+          "date_obs": "",
+          "exposure_s": 86603.2,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/NGC 7469__P0760350801M2S002SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0760350801",
+          "instrument": "EPN",
+          "epoch": 6,
+          "date_obs": "",
+          "exposure_s": 65975.1,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/NGC 7469__P0760350801PNS003SRSPEC0001__candidate.png"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "source": "NGC 931",
+      "dir_name": "23_NGC_931",
+      "n_epochs": 2,
+      "n_pointed_groups": 7,
+      "contact_sheet": "figures/regions/23_NGC_931_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101002002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2015-08-12",
+          "exposure_s": 62950.5,
+          "source_png": "reproduction/region_audit/reviewed78/60101002002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101002002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2015-08-12",
+          "exposure_s": 62851.6,
+          "source_png": "reproduction/region_audit/reviewed78/60101002002/B/regions.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0760530201",
+          "instrument": "EMOS1",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 89935.2,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/NGC 931__P0760530201M1S002SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0760530201",
+          "instrument": "EMOS2",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 89901.2,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/NGC 931__P0760530201M2S003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0760530201",
+          "instrument": "EPN",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 84508.0,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/NGC 931__P0760530201PNS001SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101002004",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2015-08-15",
+          "exposure_s": 64241.6,
+          "source_png": "reproduction/region_audit/reviewed78/60101002004/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101002004",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2015-08-15",
+          "exposure_s": 64131.1,
+          "source_png": "reproduction/region_audit/reviewed78/60101002004/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "source": "SWIFT J212745.6+565636",
+      "dir_name": "24_SWIFT_J212745.6+565636",
+      "n_epochs": 5,
+      "n_pointed_groups": 13,
+      "contact_sheet": "figures/regions/24_SWIFT_J212745.6+565636_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001110002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2012-11-04",
+          "exposure_s": 49199.9,
+          "source_png": "reproduction/region_audit/reviewed78/60001110002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001110002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2012-11-04",
+          "exposure_s": 49127.7,
+          "source_png": "reproduction/region_audit/reselect_60001110002B/enlarged/comparison.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001110003",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2012-11-05",
+          "exposure_s": 28763.8,
+          "source_png": "reproduction/region_audit/reviewed78/60001110003/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001110003",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2012-11-05",
+          "exposure_s": 28734.8,
+          "source_png": "reproduction/region_audit/reviewed78/60001110003/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001110005",
+          "instrument": "FPMA",
+          "epoch": 2,
+          "date_obs": "2012-11-06",
+          "exposure_s": 74577.8,
+          "source_png": "reproduction/region_audit/reviewed78/60001110005/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001110005",
+          "instrument": "FPMB",
+          "epoch": 2,
+          "date_obs": "2012-11-06",
+          "exposure_s": 74497.2,
+          "source_png": "reproduction/region_audit/reviewed78/60001110005/B/regions.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0693781801",
+          "instrument": "EMOS1",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 121402.2,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/SWIFT J212745.6+565636__P0693781801M1U002SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0693781801",
+          "instrument": "EMOS2",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 121754.9,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/SWIFT J212745.6+565636__P0693781801M2U002SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0693781801",
+          "instrument": "EPN",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 93395.8,
+          "source_png": "reproduction/xmm_literature_map/\u5355\u5706\u80cc\u666f_\u4ec5\u56fe\u7247/SWIFT J212745.6+565636__P0693781801PNS003SRSPEC0001__candidate.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001110007",
+          "instrument": "FPMA",
+          "epoch": 3,
+          "date_obs": "2012-11-08",
+          "exposure_s": 42106.4,
+          "source_png": "reproduction/region_audit/reviewed78/60001110007/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001110007",
+          "instrument": "FPMB",
+          "epoch": 3,
+          "date_obs": "2012-11-08",
+          "exposure_s": 42063.1,
+          "source_png": "reproduction/region_audit/reviewed78/60001110007/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60402008004",
+          "instrument": "FPMA",
+          "epoch": 4,
+          "date_obs": "2018-07-16",
+          "exposure_s": 71567.6,
+          "source_png": "reproduction/region_audit/reviewed78/60402008004/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60402008004",
+          "instrument": "FPMB",
+          "epoch": 4,
+          "date_obs": "2018-07-16",
+          "exposure_s": 71626.3,
+          "source_png": "reproduction/region_audit/reviewed78/60402008004/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "source": "UGC 06728",
+      "dir_name": "25_UGC_06728",
+      "n_epochs": 2,
+      "n_pointed_groups": 4,
+      "contact_sheet": "figures/regions/25_UGC_06728_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60160450002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2016-07-10",
+          "exposure_s": 22614.6,
+          "source_png": "reproduction/region_audit/reviewed78/60160450002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60160450002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2016-07-10",
+          "exposure_s": 22520.1,
+          "source_png": "reproduction/region_audit/reviewed78/60160450002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60376007002",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2017-10-13",
+          "exposure_s": 58076.6,
+          "source_png": "reproduction/region_audit/reviewed78/60376007002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60376007002",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2017-10-13",
+          "exposure_s": 57949.3,
+          "source_png": "reproduction/region_audit/reviewed78/60376007002/B/regions.png"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "source": "WKK 4438",
+      "dir_name": "26_WKK_4438",
+      "n_epochs": 2,
+      "n_pointed_groups": 4,
+      "contact_sheet": "figures/regions/26_WKK_4438_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60061259002",
+          "instrument": "FPMA",
+          "epoch": 0,
+          "date_obs": "2013-09-19",
+          "exposure_s": 21941.4,
+          "source_png": "reproduction/region_audit/reviewed78/60061259002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60061259002",
+          "instrument": "FPMB",
+          "epoch": 0,
+          "date_obs": "2013-09-19",
+          "exposure_s": 21892.6,
+          "source_png": "reproduction/region_audit/reviewed78/60061259002/B/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60401022002",
+          "instrument": "FPMA",
+          "epoch": 1,
+          "date_obs": "2018-09-21",
+          "exposure_s": 100941.8,
+          "source_png": "reproduction/region_audit/reviewed78/60401022002/A/regions.png"
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60401022002",
+          "instrument": "FPMB",
+          "epoch": 1,
+          "date_obs": "2018-09-21",
+          "exposure_s": 100569.0,
+          "source_png": "reproduction/region_audit/reviewed78/60401022002/B/regions.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+\begin{table*}
+\centering
+\caption{Hierarchical Bayesian 2D profile-likelihood posterior constraints on the reduced-feedback slab-corona equilibrium parameters across the four nested subsamples, three prior choices, and systematic cross-checks.}
+\label{tab:hbm_posteriors}
+\renewcommand{\arraystretch}{1.20}
+\begin{tabular}{llccccc}
+\hline
+Subsample & Prior / Cross-check & $d_{\rm loc}$ & $f_{\rm loc}$ & $g$ & $\sigma_{\rm int}$ (dex) & $f_{\rm glob}$ \\
+\hline
+All primary ($N=27$) & Fiducial (uniform $f_{\rm loc}, g$) & $0.147^{+0.061}_{-0.081}$ & $0.866^{+0.069}_{-0.045}$ & $0.142^{+0.146}_{-0.096}$ & $0.136^{+0.025}_{-0.020}$ & --- \\
+ & Log-uniform $g$ & $0.194^{+0.042}_{-0.056}$ & $0.831^{+0.043}_{-0.030}$ & $0.043^{+0.103}_{-0.028}$ & $0.134^{+0.024}_{-0.019}$ & --- \\
+ & Global $C=g$ prior & $0.122^{+0.061}_{-0.069}$ & $0.886^{+0.061}_{-0.048}$ & $0.181^{+0.126}_{-0.100}$ & $0.137^{+0.025}_{-0.020}$ & $0.591^{+0.256}_{-0.281}$ \\
+\hline
+Non-NLS1 ($N=22$) & Fiducial (uniform $f_{\rm loc}, g$) & $0.116^{+0.042}_{-0.061}$ & $0.891^{+0.054}_{-0.034}$ & $0.106^{+0.114}_{-0.070}$ & $0.090^{+0.020}_{-0.016}$ & --- \\
+ & Log-uniform $g$ & $0.148^{+0.027}_{-0.040}$ & $0.865^{+0.032}_{-0.021}$ & $0.036^{+0.077}_{-0.022}$ & $0.088^{+0.020}_{-0.015}$ & --- \\
+ & Global $C=g$ prior & $0.098^{+0.044}_{-0.054}$ & $0.907^{+0.049}_{-0.036}$ & $0.137^{+0.100}_{-0.076}$ & $0.090^{+0.020}_{-0.016}$ & $0.578^{+0.258}_{-0.276}$ \\
+\hline
+Core NLS1 ($N=5$) & Fiducial (uniform $f_{\rm loc}, g$) & $0.296^{+0.253}_{-0.194}$ & $0.762^{+0.140}_{-0.130}$ & $0.435^{+0.314}_{-0.287}$ & $0.187^{+0.095}_{-0.060}$ & --- \\
+ & Log-uniform $g$ & $0.441^{+0.231}_{-0.213}$ & $0.683^{+0.123}_{-0.099}$ & $0.096^{+0.330}_{-0.075}$ & $0.181^{+0.096}_{-0.059}$ & --- \\
+ & Global $C=g$ prior & $0.241^{+0.219}_{-0.158}$ & $0.798^{+0.122}_{-0.124}$ & $0.464^{+0.276}_{-0.247}$ & $0.187^{+0.095}_{-0.060}$ & $0.645^{+0.230}_{-0.289}$ \\
+\hline
+Non-NLS1 ($N=22$) & Seed $kT_{\rm bb}=10$ eV (fiducial) & $0.135^{+0.043}_{-0.066}$ & $0.876^{+0.056}_{-0.034}$ & $0.107^{+0.122}_{-0.071}$ & $0.092^{+0.021}_{-0.016}$ & --- \\
+Non-NLS1 ($N=22$) & Scheme B polygon inversion & $0.117^{+0.042}_{-0.061}$ & $0.890^{+0.054}_{-0.033}$ & $0.105^{+0.114}_{-0.070}$ & $0.090^{+0.020}_{-0.015}$ & --- \\
+\hline
+\end{tabular}
+\begin{minipage}{0.96\linewidth}
+\footnotesize
+\emph{Notes.} Reported values are posterior medians and 68\% credible intervals (16th--84th percentiles). $d_{\rm loc}=(1-f_{\rm loc})/f_{\rm loc}$ is the local disc-to-corona dissipation ratio beneath active coronal patches, $f_{\rm loc}$ is the local coronal dissipation fraction, $g$ is the effective radiative-feedback factor, and $\sigma_{\rm int}$ is the inferred intrinsic logarithmic scatter normal to the equilibrium curve in $(\log_{10} kT_{\rm e}, \log_{10}\tau_{\rm T})$. Under the global $C=g$ prior, $f_{\rm glob}=C f_{\rm loc}/(1-C+C f_{\rm loc})$ gives the implied global coronal dissipation fraction. Scheme B independently reconstructs each source's 2D Gaussian likelihood directly from its closed $1\sigma$ contour polygon rather than the full 2D $\Delta\chi^2$ grid.
+\end{minipage}
+\renewcommand{\arraystretch}{1.0}
+\end{table*}

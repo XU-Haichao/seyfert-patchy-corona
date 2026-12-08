@@ -746,10 +746,10 @@ def make_fig7(sample_rows: list[dict]) -> None:
         f_s = (rx_val / (1.0 - eta_v)) * ((1.0 - psc_v * g_grid * eta_v) / (1.0 + psc_v * d_grid))
         return w_quantiles(f_s, w_grid)
 
-    def invert_C_phys(rx_val, eta_v, psc_v, min_mass=0.008):
+    def invert_C_phys(rx_val, eta_v, psc_v, min_mass=0.05):
         f_s = (rx_val / (1.0 - eta_v)) * ((1.0 - psc_v * g_grid * eta_v) / (1.0 + psc_v * d_grid))
-        in_b = (f_s > 0.0) & (f_s < 0.985)
-        C_s = np.where(in_b, d_grid * f_s / np.maximum(1.0 - f_s, 1e-6), np.inf)
+        in_b = (f_s > 0.0) & (f_s < 0.9999)
+        C_s = np.where(in_b, d_grid * f_s / np.maximum(1.0 - f_s, 1e-12), np.inf)
         valid = in_b & (C_s <= g_grid)
         if float(w_grid[valid].sum()) < min_mass:
             return None
@@ -776,7 +776,7 @@ def make_fig7(sample_rows: list[dict]) -> None:
             rx_sm = S_sm / kfn(lam)
             fq = invert_f_uncon(rx_sm, eta_m, psc_m)
             f16_all.append(fq[0]); f50_all.append(fq[1]); f84_all.append(fq[2])
-            cq = invert_C_phys(rx_sm, eta_m, psc_m, min_mass=0.015)
+            cq = invert_C_phys(rx_sm, eta_m, psc_m, min_mass=0.05)
             if cq is not None:
                 lg_c.append(lam)
                 c16.append(cq[0]); c50.append(cq[1]); c84.append(cq[2])
@@ -795,7 +795,7 @@ def make_fig7(sample_rows: list[dict]) -> None:
             rx_i = x["ratio_Lcomp_over_L210_mu05_comp_refl"] / kfn(x["lambda_Edd"])
             fq = invert_f_uncon(rx_i, x["eta"], x["p_sc"])
             sx_f.append(x["lambda_Edd"]); sf_pts.append(fq[1])
-            cq = invert_C_phys(rx_i, x["eta"], x["p_sc"], min_mass=0.005)
+            cq = invert_C_phys(rx_i, x["eta"], x["p_sc"], min_mass=0.05)
             if cq is not None:
                 sx_c.append(x["lambda_Edd"]); sc_pts.append(cq[1])
         ax2.scatter(sx_f, sf_pts, c=col, marker=mk, s=14, edgecolors="white", linewidths=0.35, alpha=0.90, zorder=5)

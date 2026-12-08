@@ -674,22 +674,32 @@ def make_fig7(sample_rows: list[dict]) -> None:
 
     mk_map = {"BLS1": "o", "CLAGN": "s", "Disputed": "D", "NLS1": "^"}
     col_map = {"BLS1": "#111111", "CLAGN": "#111111", "Disputed": "#f1c40f", "NLS1": "#d62728"}
+    y_top_a = 7.65
     for s5 in r5:
         cls = classify_4way(s_by_src[s5["source"]])
         c = col_map[cls]
         mk = mk_map[cls]
         mec = "white" if c == "#111111" else "black"
-        ax1.scatter(s5["lambda_Edd"], s5["ratio_Lcomp_over_L210_mu05_comp_refl"],
-                    c=c, marker=mk, s=18 if cls != "NLS1" else 22, edgecolors=mec, linewidths=0.4, zorder=5)
+        yv = s5["ratio_Lcomp_over_L210_mu05_comp_refl"]
+        if yv <= y_top_a:
+            ax1.scatter(s5["lambda_Edd"], yv,
+                        c=c, marker=mk, s=18 if cls != "NLS1" else 22, edgecolors=mec, linewidths=0.4, zorder=5)
+        else:
+            ax1.annotate(
+                "", xy=(s5["lambda_Edd"], y_top_a - 0.04), xytext=(s5["lambda_Edd"], y_top_a - 0.42),
+                arrowprops=dict(arrowstyle="-|>,head_width=0.22,head_length=0.35", color=c, lw=1.1),
+                zorder=6,
+            )
+            ax1.text(s5["lambda_Edd"] * 0.84, y_top_a - 0.16, rf"${yv:.1f}$",
+                     color=c, fontsize=6.6, ha="right", va="top", fontweight="bold", zorder=6)
 
     non5 = [x for x in r5 if is_non_nls1(s_by_src[x["source"]])]
     lx = np.log10([x["lambda_Edd"] for x in non5])
     ly = np.array([x["ratio_Lcomp_over_L210_mu05_comp_refl"] for x in non5])
     coef = np.polyfit(lx, ly, 1)
-    xg = np.geomspace(4e-3, 1.5, 120)
+    xg = np.geomspace(2.2e-3, 1.5, 120)
     fit_line, = ax1.plot(xg, coef[0] * np.log10(xg) + coef[1], color="#1f5a99", ls="--", lw=1.25, alpha=0.88)
-    y_all_rat = [x["ratio_Lcomp_over_L210_mu05_comp_refl"] for x in r5]
-    ax1.set_xscale("log"); ax1.set_xlim(3.0e-3, 2.2); ax1.set_ylim(3.2, max(7.4, max(y_all_rat) + 0.5))
+    ax1.set_xscale("log"); ax1.set_xlim(1.7e-3, 2.2); ax1.set_ylim(3.55, y_top_a)
     ax1.set_xlabel(r"$\lambda_{\rm Edd}$", fontsize=9.2)
     ax1.set_ylabel(r"$L_{\rm comp}^\uparrow / L_{2-10}$", fontsize=9.2)
     ax1.set_title(r"(a) Spectral factor ($5\,\mathrm{eV}$)", fontsize=8.8, pad=4)

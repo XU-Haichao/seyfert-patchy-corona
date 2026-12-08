@@ -20,10 +20,10 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "reproduction/dloc_g_equilibrium_20261202"))
 from equilibrium_dloc_g import SlabEquilibriumModel, y_slab
 
-SRC_DIR = ROOT / "reproduction/dloc_g_posterior_20261202"
+SRC_DIR = ROOT / "manuscript_v3/data"
 OUT_DIR = ROOT / "manuscript_v3/data"
-NPZ_PATH = SRC_DIR / "all27_2d_likelihood_samples.npz"
-AUDIT_PATH = SRC_DIR / "all27_2d_likelihood_audit.json"
+NPZ_PATH = SRC_DIR / "all_2d_likelihood_samples.npz"
+AUDIT_PATH = SRC_DIR / "all_2d_likelihood_audit.json"
 
 
 def precompute_weq_grid(model: SlabEquilibriumModel, dloc_arr: np.ndarray, g_arr: np.ndarray, u_nodes: np.ndarray):
@@ -284,11 +284,19 @@ def main():
     classes = list(dat["classes"])
     audit = json.loads(AUDIT_PATH.read_text())
 
-    # Define the 4 subsamples
+    # Define the 4 subsamples dynamically from boolean flags if present
     idx_all27 = np.arange(len(sources))
-    idx_non_nls1_22 = np.array([i for i, c in enumerate(classes) if c != "NLS1"])
-    idx_strict_bls1_19 = np.array([i for i, (s, c) in enumerate(zip(sources, classes)) if c != "NLS1" and not c.startswith("Disputed") and s != "UGC 06728"])
-    idx_core_nls1_5 = np.array([i for i, c in enumerate(classes) if c == "NLS1"])
+    if "in_non_nls1" in dat.files:
+        in_non = dat["in_non_nls1"].astype(bool)
+        in_core = dat["in_core_nls1"].astype(bool)
+        is_disp = dat["is_disputed_nls1"].astype(bool)
+        idx_non_nls1_22 = np.where(in_non)[0]
+        idx_strict_bls1_19 = np.where(in_non & (~is_disp))[0]
+        idx_core_nls1_5 = np.where(in_core)[0]
+    else:
+        idx_non_nls1_22 = np.array([i for i, c in enumerate(classes) if c != "NLS1"])
+        idx_strict_bls1_19 = np.array([i for i, (s, c) in enumerate(zip(sources, classes)) if c != "NLS1" and not c.startswith("Disputed") and s != "UGC 06728"])
+        idx_core_nls1_5 = np.array([i for i, c in enumerate(classes) if c == "NLS1"])
 
     subsamples = {
         "all27": idx_all27,
@@ -296,7 +304,13 @@ def main():
         "strict_bls1_19": idx_strict_bls1_19,
         "core_nls1_5": idx_core_nls1_5,
     }
-    print("Subsample sizes:", {k: len(v) for k, v in subsamples.items()})
+    sample_counts = {
+        "all27": int(len(idx_all27)),
+        "non_nls1_22": int(len(idx_non_nls1_22)),
+        "strict_bls1_19": int(len(idx_strict_bls1_19)),
+        "core_nls1_5": int(len(idx_core_nls1_5)),
+    }
+    print("Subsample sizes:", sample_counts)
 
     # Fine deterministic 3D grid:
     # d_loc: 0.0 + dense near 0 up to 5.0 (f_loc in [0.167, 1.0])
@@ -325,7 +339,8 @@ def main():
     logL_5eV = compute_loglike_cube(U_all, W_all, u_nodes, weq5, sig_arr)
 
     priors = ["fiducial", "log_g", "global_Cg"]
-    results_json = {"grid": {"d_loc": dloc_arr.tolist(), "g": g_arr.tolist(), "sigma_int": sig_arr.tolist()},
+    results_json = {"sample_counts": sample_counts,
+                    "grid": {"d_loc": dloc_arr.tolist(), "g": g_arr.tolist(), "sigma_int": sig_arr.tolist()},
                     "main_5eV": {}, "cross_checks": {}}
     save_arrays = {"d_loc": dloc_arr, "g": g_arr, "sigma_int": sig_arr}
 

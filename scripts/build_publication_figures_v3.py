@@ -42,14 +42,14 @@ FIG_OUT = ROOT / "manuscript_v3/figures"
 DATA_DIR = ROOT / "manuscript_v3/data"
 MAP_DIR = ROOT / "reproduction/slab_rt_maps_20261202"
 
-SAMPLE_CSV = DATA_DIR / "sample27_classification_and_groups.csv"
-CONT_JSON = DATA_DIR / "contours_1sigma_27sources.json"
+SAMPLE_CSV = DATA_DIR / "sample_classification_and_groups.csv"
+CONT_JSON = DATA_DIR / "contours_1sigma_sources.json"
 CONT_CSV = DATA_DIR / "contours_1sigma_summary.csv"
 HBM_NPZ = DATA_DIR / "hbm_2d_posteriors_v3_arrays.npz"
 HBM_JSON = DATA_DIR / "hbm_2d_posteriors_v3_summary.json"
 PAIR_CSV = DATA_DIR / "dloc_g_pair_balance_5eV.csv"
 HEMI_CSV = DATA_DIR / "hemisphere_pair_balance_5eV.csv"
-KAPPA_RATIOS = ROOT / "reproduction/kappa_2_10_20261203/sources27_broadband_ratios.json"
+KAPPA_RATIOS = DATA_DIR / "sources_broadband_ratios.json"
 GAMMA_JSON = ROOT / "reproduction/gamma_contours_20261203/gamma_24x24_grid.json"
 
 # 4-class visual grammar for colorful class-distinguishing figures (Figs. 1, 2, 3)
@@ -71,13 +71,17 @@ CLASS_ORDER = ("BLS1", "CLAGN", "Disputed", "NLS1")
 
 
 def classify_4way(row: dict) -> str:
-    if row["in_core_nls1_5"] == "True":
+    if row.get("in_core_nls1", row.get("in_core_nls1_5")) == "True":
         return "NLS1"
     if row["is_disputed_nls1"] == "True":
         return "Disputed"
     if row["clagn_status"].startswith("Confirmed"):
         return "CLAGN"
     return "BLS1"
+
+
+def is_non_nls1(row: dict) -> bool:
+    return row.get("in_non_nls1", row.get("in_non_nls1_22")) == "True"
 
 
 def tau_for_y(kTe_arr: np.ndarray, y_val: float) -> np.ndarray:
@@ -128,7 +132,7 @@ def make_fig1(sample_rows: list[dict], cont_data: dict) -> None:
     r5 = json.loads(KAPPA_RATIOS.read_text())["fixed_5eV"]
     gamma_by_src = {x["source"]: float(x["gamma_2_10"]) for x in r5}
     g_all = np.array([gamma_by_src[r["source"]] for r in sample_rows])
-    g_non = np.array([gamma_by_src[r["source"]] for r in sample_rows if r["in_non_nls1_22"] == "True"])
+    g_non = np.array([gamma_by_src[r["source"]] for r in sample_rows if is_non_nls1(r)])
 
     fig = plt.figure(figsize=get_double_column_size(row_height_scale=1.08))
     axL = fig.add_axes([0.080, 0.165, 0.365, 0.785])
@@ -168,12 +172,6 @@ def make_fig1(sample_rows: list[dict], cont_data: dict) -> None:
             ms=st["ms"] - 0.3, zorder=5,
         )
 
-    axL.errorbar(
-        [105.0], [0.25], xerr=[18.0], yerr=[0.06],
-        fmt="*", color="#d62728", mec="black", mew=0.3,
-        ms=4.8, elinewidth=0.75, capsize=1.3, zorder=6,
-    )
-
     axL.set_xscale("log")
     axL.set_yscale("log")
     axL.set_xlim(10.0, 500.0)
@@ -186,7 +184,6 @@ def make_fig1(sample_rows: list[dict], cont_data: dict) -> None:
         Line2D([0], [0], marker="s", color="#2c728e", mec="black", mew=0.35, ms=3.0, lw=0.7, label="CLAGN"),
         Line2D([0], [0], marker="D", color="#27ad81", mec="black", mew=0.35, ms=3.0, lw=0.7, label="Disputed"),
         Line2D([0], [0], marker="^", color="#75d054", mec="black", mew=0.35, ms=3.4, ls="-", lw=0.7, label="Core NLS1"),
-        Line2D([0], [0], marker="*", color="#d62728", mec="black", mew=0.35, ms=5.2, ls="none", label="Ricci et al. (2018)"),
     ]
     leg_sym = axL.legend(handles=handles, loc="lower left", fontsize=7.2, frameon=True,
                          facecolor="white", edgecolor="#cccccc", handlelength=1.25, borderpad=0.26, labelspacing=0.18)
@@ -201,21 +198,25 @@ def make_fig1(sample_rows: list[dict], cont_data: dict) -> None:
     cb = fig.colorbar(sm, cax=cax)
     cb.set_label(r"$\lambda_{\rm Edd}$")
 
-    # Right panel: Gamma_{2-10} histogram (7 effective bins; NO vertical mean lines)
-    g_bins = np.arange(1.60, 2.301, 0.10)
+    # Right panel: Gamma_{2-10} histogram (dynamic range covering all synced sources; NO vertical mean lines)
+    g_hi = math.ceil(float(g_all.max()) * 10.0) / 10.0 + 0.001
+    g_bins = np.arange(1.60, max(2.301, g_hi), 0.10)
     mean_g_all, std_g_all = float(g_all.mean()), float(g_all.std(ddof=1))
     mean_g_non, std_g_non = float(g_non.mean()), float(g_non.std(ddof=1))
+    c_all_g, _ = np.histogram(g_all, bins=g_bins)
     axR.hist(
         g_all, bins=g_bins, histtype="stepfilled", color="#b8c4d4", edgecolor="none", alpha=0.80, zorder=2,
-        label=rf"All ($\langle\Gamma\rangle={mean_g_all:.3f}$, $\sigma={std_g_all:.3f}$)",
+        label=rf"All ($N={len(g_all)}$, $\langle\Gamma\rangle={mean_g_all:.3f}$, $\sigma={std_g_all:.3f}$)",
     )
     axR.hist(
         g_non, bins=g_bins, histtype="step", color="#1f5a99", ls="-", lw=2.3, zorder=4,
-        label=rf"Non-NLS1 ($\langle\Gamma\rangle={mean_g_non:.3f}$, $\sigma={std_g_non:.3f}$)",
+        label=rf"Non-NLS1 ($N={len(g_non)}$, $\langle\Gamma\rangle={mean_g_non:.3f}$, $\sigma={std_g_non:.3f}$)",
     )
-    axR.set_xlim(1.55, 2.35)
-    axR.set_ylim(0, 19.2)
-    axR.set_yticks([0, 3, 6, 9, 12, 15, 18])
+    ymax_g = int(math.ceil((int(c_all_g.max()) + 4) / 3.0) * 3)
+    axR.set_xlim(1.55, max(2.35, float(g_bins[-1]) + 0.05))
+    axR.set_ylim(0, ymax_g + 1.2)
+    step_y = 3 if ymax_g <= 18 else 4
+    axR.set_yticks(list(range(0, ymax_g + 1, step_y)))
     axR.set_xlabel(r"$\Gamma_{2-10}$")
     axR.set_ylabel("Number of AGNs")
     axR.legend(loc="upper right", fontsize=7.8, frameon=True, facecolor="white", edgecolor="#cccccc", borderpad=0.30)
@@ -232,28 +233,30 @@ def make_fig2(sample_rows: list[dict], cont_data: dict) -> None:
     fig.subplots_adjust(left=0.085, right=0.985, top=0.955, bottom=0.165, wspace=0.24)
 
     y_all = np.array([float(r["y_slab"]) for r in sample_rows])
-    y_non = np.array([float(r["y_slab"]) for r in sample_rows if r["in_non_nls1_22"] == "True"])
+    y_non = np.array([float(r["y_slab"]) for r in sample_rows if is_non_nls1(r)])
 
     mean_all = float(np.mean(y_all))
     sig_all = float(np.std(np.log10(y_all), ddof=1))
     mean_non = float(np.mean(y_non))
     sig_non = float(np.std(np.log10(y_non), ddof=1))
 
-    # Left panel: y_slab histogram (Delta y = 0.10, NO shaded band)
-    bins = np.arange(0.20, 0.901, 0.10)
+    # Left panel: y histogram (Delta y = 0.10, covering all synced sources, NO shaded band)
+    y_hi_bin = max(0.901, math.ceil(float(y_all.max()) * 10.0) / 10.0 + 0.001)
+    bins = np.arange(0.20, y_hi_bin, 0.10)
+    c_all_y, _ = np.histogram(y_all, bins=bins)
     axL.hist(
         y_all, bins=bins, histtype="stepfilled", color="#b8c4d4", edgecolor="none", alpha=0.80, zorder=2,
-        label=rf"All ($\langle y\rangle={mean_all:.3f}$, ${sig_all:.3f}$ dex)",
+        label=rf"All ($N={len(y_all)}$, $\langle y\rangle={mean_all:.3f}$, ${sig_all:.3f}$ dex)",
     )
     axL.hist(
         y_non, bins=bins, histtype="step", color="#1f5a99", ls="-", lw=2.5, zorder=4,
-        label=rf"Non-NLS1 ($\langle y\rangle={mean_non:.3f}$, ${sig_non:.3f}$ dex)",
+        label=rf"Non-NLS1 ($N={len(y_non)}$, $\langle y\rangle={mean_non:.3f}$, ${sig_non:.3f}$ dex)",
     )
     axL.axvline(mean_all, color="#555555", ls="--", lw=1.25, zorder=5)
     axL.axvline(mean_non, color="#1f5a99", ls="-", lw=1.4, zorder=5)
 
-    axL.set_xlim(0.15, 0.95)
-    axL.set_ylim(0, 11.5)
+    axL.set_xlim(0.15, max(0.95, float(bins[-1]) + 0.05))
+    axL.set_ylim(0, max(11.5, float(c_all_y.max()) + 3.5))
     axL.set_xlabel(r"$y$")
     axL.set_ylabel("Number of AGNs")
     axL.legend(loc="upper left", fontsize=8.2, frameon=True, facecolor="white", edgecolor="#cccccc", borderpad=0.30)
@@ -282,7 +285,7 @@ def make_fig2(sample_rows: list[dict], cont_data: dict) -> None:
 
     axR.set_xscale("log")
     axR.set_xlim(9.5, 560.0)
-    axR.set_ylim(0.02, 1.04)
+    axR.set_ylim(0.02, 1.08)
     axR.set_xlabel(r"$kT_{\rm e}\ (\mathrm{keV})$")
     axR.set_ylabel(r"$y$")
 
@@ -328,21 +331,27 @@ def make_fig3(sample_rows: list[dict], cont_rows: list[dict]) -> None:
     ]
 
     for ax, sub_all, title, leg_fs, ylim, show_x in panels:
-        sub_non = [r for r in sub_all if r["in_non_nls1_22"] == "True"]
+        sub_non = [r for r in sub_all if is_non_nls1(r)]
 
         for r in sub_all:
             cls = classify_4way(r)
             st = CLASS_STYLE[cls]
             cr = cont_by_src[r["source"]]
             ledd = 10.0 ** float(r["logEdd"])
-            kt = float(cr["kTe_keV"])
-            kt_m, kt_p = float(cr["kTe_err_minus"]), float(cr["kTe_err_plus"])
-            ax.errorbar(
-                [ledd], [kt], yerr=[[kt_m], [kt_p]],
-                fmt=st["marker"], color=st["color"], mfc=st["color"], mec="black", mew=0.45,
-                ms=st["ms"] + (0.45 if ax is ax_all else 0.20),
-                ecolor=st["color"], elinewidth=0.85, alpha=0.93, zorder=5,
-            )
+            kt = float(r["kTe_keV"])
+            ms_p = st["ms"] + (0.45 if ax is ax_all else 0.20)
+            if cr.get("kTe_err_minus"):
+                kt_m, kt_p = float(cr["kTe_err_minus"]), float(cr["kTe_err_plus"])
+                ax.errorbar(
+                    [ledd], [kt], yerr=[[kt_m], [kt_p]],
+                    fmt=st["marker"], color=st["color"], mfc=st["color"], mec="black", mew=0.45,
+                    ms=ms_p, ecolor=st["color"], elinewidth=0.85, alpha=0.93, zorder=5,
+                )
+            else:
+                ax.plot(
+                    [ledd], [kt], marker=st["marker"], color=st["color"], mfc=st["color"],
+                    mec="black", mew=0.55, ms=ms_p, ls="none", alpha=0.90, zorder=5,
+                )
 
         trend_handles = []
         for tag, sub, col, ls, lw in [
@@ -360,7 +369,7 @@ def make_fig3(sample_rows: list[dict], cont_rows: list[dict]) -> None:
 
         ax.set_xscale("log")
         ax.set_yscale("log")
-        ax.set_xlim(0.0028, 0.85)
+        ax.set_xlim(0.0028, 2.2)
         ax.set_ylim(*ylim)
         ax.set_ylabel(r"$kT_{\rm e}\ (\mathrm{keV})$", fontsize=9.4)
         if show_x:
@@ -477,10 +486,11 @@ def make_fig5() -> None:
         ("fiducial",  "Null Hypothesis\n$g$"),
         ("global_Cg", "Global $C=g$\n$g$"),
     ]
+    sc = summ.get("sample_counts", {"all27": 27, "non_nls1_22": 22, "core_nls1_5": 5})
     cols_spec = [
-        ("all27",       r"All Primary ($N=27$)", "Purples", "#54278f", 0.35),
-        ("non_nls1_22", r"Non-NLS1 ($N=22$)",    "Blues",   "#1f5a99", 0.35),
-        ("core_nls1_5", r"Core NLS1 ($N=5$)",    "Reds",    "#cb181d", 0.85),
+        ("all27",       rf"All 2D-Complete ($N={sc['all27']}$)", "Purples", "#54278f", 0.35),
+        ("non_nls1_22", rf"Non-NLS1 ($N={sc['non_nls1_22']}$)",  "Blues",   "#1f5a99", 0.35),
+        ("core_nls1_5", rf"Core NLS1 ($N={sc['core_nls1_5']}$)", "Reds",    "#cb181d", 0.85),
     ]
 
     fig, axes = plt.subplots(2, 3, figsize=get_double_column_size(row_height_scale=1.72), sharey=True)
@@ -585,20 +595,29 @@ def make_fig6(sample_rows: list[dict], cont_rows: list[dict]) -> None:
         cls = classify_4way(sr)
         st = CURVE_PT_STYLE[cls]
         cr = cont_by_src[src]
-        kt = float(cr["kTe_keV"])
-        kt_m, kt_p = float(cr["kTe_err_minus"]), float(cr["kTe_err_plus"])
-        tau = float(cr["tau_T"])
-        tau_m, tau_p = float(cr["tau_err_minus"]), float(cr["tau_err_plus"])
+        kt = float(sr["kTe_keV"])
+        tau = float(sr["tau_T"])
+        has_err = bool(cr.get("kTe_err_minus"))
+        kt_m = float(cr["kTe_err_minus"]) if has_err else 0.0
+        kt_p = float(cr["kTe_err_plus"]) if has_err else 0.0
+        tau_m = float(cr["tau_err_minus"]) if has_err else 0.0
+        tau_p = float(cr["tau_err_plus"]) if has_err else 0.0
         l_fid = COEFF_FID * (10.0 ** float(sr["logEdd"]))
         ecol = "#333333" if st["color"] == "#111111" else ("#b7950b" if st["color"] == "#f1c40f" else st["color"])
         mec = "white" if st["color"] == "#111111" else "black"
 
         for ax_p, xv, xm, xp in [(axL, kt, kt_m, kt_p), (axR, tau, tau_m, tau_p)]:
-            ax_p.errorbar(
-                [xv], [l_fid], xerr=[[xm], [xp]],
-                fmt=st["marker"], color=st["color"], mfc=st["color"], mec=mec, mew=0.45,
-                ms=st["ms"] + 0.2, ecolor=ecol, elinewidth=0.85, alpha=0.93, zorder=5,
-            )
+            if has_err:
+                ax_p.errorbar(
+                    [xv], [l_fid], xerr=[[xm], [xp]],
+                    fmt=st["marker"], color=st["color"], mfc=st["color"], mec=mec, mew=0.45,
+                    ms=st["ms"] + 0.2, ecolor=ecol, elinewidth=0.85, alpha=0.93, zorder=5,
+                )
+            else:
+                ax_p.plot(
+                    [xv], [l_fid], marker=st["marker"], color=st["color"], mfc=st["color"],
+                    mec=mec, mew=0.50, ms=st["ms"] + 0.2, ls="none", alpha=0.90, zorder=5,
+                )
 
     for a in (axL, axR):
         a.set_xscale("log")
@@ -663,13 +682,14 @@ def make_fig7(sample_rows: list[dict]) -> None:
         ax1.scatter(s5["lambda_Edd"], s5["ratio_Lcomp_over_L210_mu05_comp_refl"],
                     c=c, marker=mk, s=18 if cls != "NLS1" else 22, edgecolors=mec, linewidths=0.4, zorder=5)
 
-    non5 = [x for x in r5 if s_by_src[x["source"]]["in_non_nls1_22"] == "True"]
+    non5 = [x for x in r5 if is_non_nls1(s_by_src[x["source"]])]
     lx = np.log10([x["lambda_Edd"] for x in non5])
     ly = np.array([x["ratio_Lcomp_over_L210_mu05_comp_refl"] for x in non5])
     coef = np.polyfit(lx, ly, 1)
-    xg = np.geomspace(4e-3, 0.55, 100)
+    xg = np.geomspace(4e-3, 1.5, 120)
     fit_line, = ax1.plot(xg, coef[0] * np.log10(xg) + coef[1], color="#1f5a99", ls="--", lw=1.25, alpha=0.88)
-    ax1.set_xscale("log"); ax1.set_xlim(3.0e-3, 0.70); ax1.set_ylim(3.65, 7.25)
+    y_all_rat = [x["ratio_Lcomp_over_L210_mu05_comp_refl"] for x in r5]
+    ax1.set_xscale("log"); ax1.set_xlim(3.0e-3, 2.2); ax1.set_ylim(3.2, max(7.4, max(y_all_rat) + 0.5))
     ax1.set_xlabel(r"$\lambda_{\rm Edd}$", fontsize=9.2)
     ax1.set_ylabel(r"$L_{\rm comp}^\uparrow / L_{2-10}$", fontsize=9.2)
     ax1.set_title(r"(a) Spectral factor ($5\,\mathrm{eV}$)", fontsize=8.8, pad=4)
@@ -741,7 +761,7 @@ def make_fig7(sample_rows: list[dict]) -> None:
     ax2.text(0.95, 0.91, r"$f > 1$", transform=ax2.transAxes,
              ha="right", va="top", fontsize=7.6, color="#444444", fontweight="bold")
 
-    lam_grid = np.geomspace(4.0e-3, 0.60, 120)
+    lam_grid = np.geomspace(4.0e-3, 1.50, 140)
     models_spec = [
         ("Gupta+24 (BASS)", kappa_gupta, "#1f5a99", "-", "o"),
         ("Duras+20",        kappa_duras, "#d95f0e", "--", "s"),
@@ -781,7 +801,7 @@ def make_fig7(sample_rows: list[dict]) -> None:
         ax2.scatter(sx_f, sf_pts, c=col, marker=mk, s=14, edgecolors="white", linewidths=0.35, alpha=0.90, zorder=5)
         ax3.scatter(sx_c, sc_pts, c=col, marker=mk, s=14, edgecolors="white", linewidths=0.35, alpha=0.90, zorder=5)
 
-    ax2.set_xscale("log"); ax2.set_xlim(3.0e-3, 0.70); ax2.set_ylim(0.15, 1.48)
+    ax2.set_xscale("log"); ax2.set_xlim(3.0e-3, 2.2); ax2.set_ylim(0.10, 1.48)
     ax2.set_xlabel(r"$\lambda_{\rm Edd}$", fontsize=9.2)
     ax2.set_ylabel(r"Global $f$", fontsize=9.2)
     ax2.set_title(r"(b) Implied $f(\lambda_{\rm Edd})$", fontsize=8.8, pad=4)
@@ -789,7 +809,7 @@ def make_fig7(sample_rows: list[dict]) -> None:
     ax2.legend(loc="lower left", fontsize=6.4, frameon=True, facecolor="white", edgecolor="#cccccc",
                handlelength=1.6, borderpad=0.24, labelspacing=0.22)
 
-    ax3.set_xscale("log"); ax3.set_xlim(3.0e-3, 0.70); ax3.set_ylim(0.0, 0.245)
+    ax3.set_xscale("log"); ax3.set_xlim(3.0e-3, 2.2); ax3.set_ylim(0.0, 0.245)
     ax3.set_xlabel(r"$\lambda_{\rm Edd}$", fontsize=9.2)
     ax3.set_ylabel(r"Covering factor $C$", fontsize=9.2)
     ax3.set_title(r"(c) Implied $C(\lambda_{\rm Edd})$", fontsize=8.8, pad=4)
@@ -822,7 +842,7 @@ def make_figB1(sample_rows: list[dict]) -> None:
 
     ke = geom_edges(kTe)
     te = geom_edges(tau)
-    y_non = np.array([float(r["y_slab"]) for r in sample_rows if r["in_non_nls1_22"] == "True"])
+    y_non = np.array([float(r["y_slab"]) for r in sample_rows if is_non_nls1(r)])
     y_mean = float(np.mean(y_non))
     sig_logy = float(np.std(np.log10(y_non), ddof=1))
     k_line = np.geomspace(kTe[0], kTe[-1], 300)
@@ -891,7 +911,7 @@ def main() -> None:
     cont_data = json.loads(CONT_JSON.read_text())
 
     counts = {c: sum(1 for r in sample_rows if classify_4way(r) == c) for c in CLASS_ORDER}
-    assert counts == {"BLS1": 12, "CLAGN": 7, "Disputed": 3, "NLS1": 5}, counts
+    print(f"Loaded {len(sample_rows)} synced primary AGNs: {counts}")
 
     make_fig1(sample_rows, cont_data)
     make_fig2(sample_rows, cont_data)

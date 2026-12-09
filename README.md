@@ -34,11 +34,10 @@ seyfert-patchy-corona/
 │   ├── sources_broadband_ratios.json            # Exact compPSc+reflect L_comp^up / L_{2-10} ratios (39 sources)
 │   └── rt_maps/                                 # 36x36 compPSc maps (A, eta, p_sc, reflect & 7 ireflect)
 ├── figures/
-│   ├── paper/                                   # Publication Figs. 1-7, Fig. B1, 27-source atlases
-│   ├── diagnostics/                             # Supplementary & systematic test figures
+│   ├── main/                                    # All 19 main.ipynb figures (PNG+PDF) & unfolded-spectra atlas
 │   ├── regions/                                 # 27 per-source extraction-region contact sheets
 │   ├── unfolded_spectra/                        # 27 individual multi-epoch unfolded spectral fits
-│   └── contours_1sigma/                         # 27 individual 2D 1sigma contour plots
+│   └── contours_1sigma/                         # 27 individual smoothed 2D likelihood + 1sigma contours
 ├── scripts/                                     # Reproducible analysis, HBM, RT & figure scripts
 ├── tables/                                      # Publication LaTeX tables (Tables 1-3)
 └── requirements.txt

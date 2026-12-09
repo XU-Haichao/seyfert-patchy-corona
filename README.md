@@ -41,6 +41,8 @@ seyfert-patchy-corona/
 │   ├── regions/                                 # 27 per-source extraction-region contact sheets
 │   ├── unfolded_spectra/                        # 27 individual multi-epoch unfolded spectral fits
 │   └── contours_1sigma/                         # 27 individual smoothed 2D likelihood + 1sigma contours
+├── models/
+│   └── comppsc_xspec/                           # Patched XSPEC Fortran compPSc local model & patch notes
 ├── scripts/                                     # Reproducible analysis, HBM, RT & figure scripts
 ├── tables/                                      # Publication LaTeX tables (Tables 1-3)
 └── requirements.txt

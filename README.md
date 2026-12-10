@@ -37,7 +37,7 @@ seyfert-patchy-corona/
 │       ├── hbm_2d_posteriors_v3_summary.json    # HBM posterior quantiles (3 priors, 5/10 eV, Scheme B, C=g)
 │       └── ireflect_sensitivity_summary.json    # reflect vs ireflect equilibrium & HBM sensitivity tests
 ├── figures/
-│   ├── main/                                    # All 20 main.ipynb figures (PNG+PDF) & unfolded-spectra atlas
+│   ├── main/                                    # All 20 main.ipynb figures (PDF) & unfolded-spectra atlas
 │   ├── regions/                                 # 27 per-source extraction-region contact sheets
 │   ├── unfolded_spectra/                        # 27 individual multi-epoch unfolded spectral fits
 │   └── contours_1sigma/                         # 27 individual smoothed 2D likelihood + 1sigma contours

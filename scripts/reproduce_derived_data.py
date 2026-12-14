@@ -739,11 +739,11 @@ def reproduce_hbm():
     DERIVED.mkdir(parents=True, exist_ok=True)
     np.savez_compressed(DERIVED / "hbm_2d_posteriors_v3_arrays.npz", **save_arrays)
     (DERIVED / "hbm_2d_posteriors_v3_summary.json").write_text(json.dumps(results_json, indent=2) + "\n")
-    non_fid = results_json["main_5eV"]["non_nls1_22"]["fiducial"]
-    print(f"[2/3 HBM] Reproduced 3D-quadrature posteriors (N={sample_counts['all27']}, Non-NLS1={sample_counts['non_nls1_22']}: "
+    non_fid = results_json["main_5eV"]["strict_bls1_19"]["fiducial"]
+    print(f"[2/3 HBM] Reproduced 3D-quadrature posteriors (N={sample_counts['all27']}, Strict Non-NLS1={sample_counts['strict_bls1_19']}: "
           f"d={non_fid['d_loc_q'][2]:.3f}, g={non_fid['g_q'][2]:.3f} <{non_fid['g_q'][4]:.3f}, sig={non_fid['sigma_int_dex_q'][2]:.3f} dex) "
           f"in {time.perf_counter()-t0:.2f}s -> {DERIVED}")
-    return (sources, U_all, W_all, in_non, dloc_arr, g_arr, sig_arr, results_json)
+    return (sources, U_all, W_all, in_non & (~is_disp), dloc_arr, g_arr, sig_arr, results_json)
 
 
 # ---------------------------------------------------------------------------
@@ -752,14 +752,15 @@ def reproduce_hbm():
 def reproduce_ireflect(hbm_state=None) -> None:
     t0 = time.perf_counter()
     if hbm_state is None:
-        sources, U_all, W_all, in_non, _, _, _ = _build_importance_samples()
+        sources, U_all, W_all, _, in_non, _, is_disp = _build_importance_samples()
+        in_strict = in_non & (~is_disp)
         hbm_v3 = json.loads((DERIVED / "hbm_2d_posteriors_v3_summary.json").read_text())
         hbm_arr = np.load(DERIVED / "hbm_2d_posteriors_v3_arrays.npz")
         dloc_arr, g_arr, sig_arr = hbm_arr["d_loc"], hbm_arr["g"], hbm_arr["sigma_int"]
     else:
-        sources, U_all, W_all, in_non, dloc_arr, g_arr, sig_arr, hbm_v3 = hbm_state
+        sources, U_all, W_all, in_strict, dloc_arr, g_arr, sig_arr, hbm_v3 = hbm_state
 
-    idx_non = np.where(in_non)[0]
+    idx_non = np.where(in_strict)[0]
     m_base = SlabEquilibriumModel(seed_eV=5)
     kt_ridge = np.geomspace(15.0, 450.0, 80)
     tau_ridge = tau_for_y(kt_ridge, 0.629)
@@ -783,8 +784,8 @@ def reproduce_ireflect(hbm_state=None) -> None:
     hbm_cases = {"xi100_T5p8e4", "xi100_T3e5", "xi100_T1e6", "xi1000_T5p8e4"}
     u_nodes = np.linspace(np.log10(10.0), np.log10(500.0), 81)
 
-    ref_fid = hbm_v3["main_5eV"]["non_nls1_22"]["fiducial"]
-    ref_cg = hbm_v3["main_5eV"]["non_nls1_22"]["global_Cg"]
+    ref_fid = hbm_v3["main_5eV"]["strict_bls1_19"]["fiducial"]
+    ref_cg = hbm_v3["main_5eV"]["strict_bls1_19"]["global_Cg"]
     summary = {
         "ridge_y_slab": 0.629,
         "ridge_kTe_range_keV": [15.0, 450.0],

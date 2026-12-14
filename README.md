@@ -19,7 +19,7 @@ seyfert-patchy-corona/
 ├── source_regions_and_multiepoch_fits.ipynb     # 27-source regions, multi-epoch fits & 1sigma contours
 ├── data/                                        # Irreducible upstream XSPEC & compPSc inputs
 │   ├── sample_classification_and_groups.csv     # Unified primary sample (39 synced: 27 + 12 extra13)
-│   ├── all_2d_chi2_grids.json.gz                # Full 2D Delta-chi2 grids for all 30 contour-complete AGNs
+│   ├── all_2d_chi2_grids.json.gz                # Full 2D Delta-chi2 grids for all 39 contour-complete AGNs
 │   ├── extra13_sync_manifest.json               # Live sync audit & HPC progress manifest
 │   ├── gamma_24x24_grid.json                    # Exact compPSc Gamma_{2-10}(kTe, tau_T) 24x24 grid
 │   ├── sources_broadband_ratios.json            # Exact compPSc+reflect L_comp^up / L_{2-10} ratios (39 sources)
@@ -64,5 +64,5 @@ jupyter notebook main.ipynb
 
 ## Key Data Highlights
 
-- **Primary sample (39 synced / 40 target)**: 27 original + 12 converged completeness-audit additions (`BLS1`: 18, `CLAGN`: 11, `Disputed`: 4, `Core NLS1`: 6; binary split: `All` $N=39$, `Non-NLS1` $N=33$, `Core NLS1` $N=6$; 1 remaining Core NLS1 `MCG -06-30-015` currently running on HPC). **30 sources** (`27 original + ESO 362-18 + WKK 1263 + NGC 7314`) have completed closed 2D $1\sigma$ contours entering the exact 2D profile-likelihood HBM (`All` $N=30$, `Non-NLS1` $N=25$, `Core NLS1` $N=5$), while the remaining 9 converged sources are plotted at their best-fit points as their 2D contour scans finish.
+- **Primary sample (39 synced / 40 target)**: 27 original + 12 converged completeness-audit additions (`BLS1`: 18, `CLAGN`: 11, `Disputed`: 4, `Core NLS1`: 6; binary split: `All` $N=39$, `Non-NLS1` $N=33$, `Core NLS1` $N=6$; 1 remaining Core NLS1 `MCG -06-30-015` currently being optimized on HPC). **All 39/39 synced sources** have completed closed 2D $1\sigma$ contours entering the exact 2D profile-likelihood HBM (`All` $N=39$, `Non-NLS1` $N=33$, `Core NLS1` $N=6$, including 100% of the Non-NLS1 sample).
 - **Exact radiative-transfer maps (`data/rt_maps/`)**: $36 \times 36$ logarithmic grids over $kT_{\rm e}\in[10, 500]\,\mathrm{keV}$ and $\tau_{\rm T}\in[0.01, 10]$ computed with the accelerated 2D-DSA GMRES `compPSc` solver (100% convergence, GMRES residual $<10^{-9}$) for $kT_{\rm bb}=5\,\mathrm{eV}$ and $10\,\mathrm{eV}$, plus seven full $36\times 36$ ionized `ireflect` albedo cross-checks ($\xi=10\text{--}1000\,\mathrm{erg\,cm\,s^{-1}}$, $T_{\rm disc}=3\times 10^4\text{--}10^6\,\mathrm{K}$).

@@ -1,5 +1,5 @@
 {
-  "synced_utc": "2026-12-08T09:13:32.415915+00:00",
+  "synced_utc": "2026-12-14T02:43:03.366575+00:00",
   "n_total": 39,
   "n_original": 27,
   "n_extra_synced": 12,
@@ -7,24 +7,23 @@
   "extra_pending_fit": [
     "MCG -06-30-015"
   ],
-  "n_closed_2d_contours": 30,
-  "n_pending_2d_contours": 9,
+  "n_closed_2d_contours": 39,
+  "n_pending_2d_contours": 0,
   "extra_contour_complete": [
     "ESO 362-18",
-    "WKK 1263",
-    "NGC 7314"
-  ],
-  "extra_contour_pending": [
     "MCG +08-11-011",
     "NGC 3516",
+    "WKK 1263",
     "NGC 5273",
     "Mrk 841",
     "ESO 141- G 055",
     "2MASX J19373299-0613046",
     "AX J1737.4-2907",
     "NGC 2992",
+    "NGC 7314",
     "HE 1136-2304"
   ],
+  "extra_contour_pending": [],
   "counts_all": {
     "All": 39,
     "Non_NLS1": 33,
@@ -33,23 +32,11 @@
     "Disputed_NLS1": 4
   },
   "counts_hbm_2d": {
-    "All": 30,
-    "Non_NLS1": 25,
-    "Core_NLS1": 5,
+    "All": 39,
+    "Non_NLS1": 33,
+    "Core_NLS1": 6,
     "Disputed_NLS1": 4
   },
   "broadband_ratios_count": 39,
-  "alerts": [
-    {
-      "source": "2MASX J19373299-0613046",
-      "extra_index": 8,
-      "result_chi2": 2097.33,
-      "grid_min_chi2": 2038.69,
-      "delta_chi2": -58.65,
-      "grid_min_kTe": 203.89,
-      "grid_min_tau": 0.05,
-      "grid_min_y": 0.176,
-      "slice_file": "coarse_010.json"
-    }
-  ]
+  "alerts": []
 }

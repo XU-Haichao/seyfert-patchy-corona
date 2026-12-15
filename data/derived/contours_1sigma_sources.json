@@ -1,7 +1,7 @@
 {
   "description": "Derived 2D 1-sigma (Delta chi2 = 2.30) closed contours and best-fit coordinates",
-  "n_sources": 39,
-  "n_closed_contours": 39,
+  "n_sources": 40,
+  "n_closed_contours": 40,
   "sources": [
     {
       "index": 0,
@@ -13859,6 +13859,306 @@
     },
     {
       "index": 13,
+      "source": "MCG -06-30-015",
+      "acc_key": "MCG -06-30-015",
+      "dir_name": "13_MCG_-06-30-015",
+      "group_short": "Core NLS1",
+      "best_kTe": 219.7124,
+      "best_tau": 0.047986,
+      "best_y_slab": 0.19064,
+      "chi2": 39801.0231,
+      "dof": 39527,
+      "delta_chi2_level": 2.3,
+      "confidence": "68.3% (2D 1-sigma)",
+      "closed": true,
+      "best_fit_strictly_inside": true,
+      "n_polygons": 1,
+      "n_vertices": 63,
+      "n_grid_points": 381,
+      "bounds_1sigma": {
+        "kTe_lo": 213.768,
+        "kTe_hi": 224.8176,
+        "kTe_err_minus": 5.9444,
+        "kTe_err_plus": 5.1052,
+        "tau_lo": 0.044114,
+        "tau_hi": 0.052747,
+        "tau_err_minus": 0.003872,
+        "tau_err_plus": 0.004761,
+        "y_lo": 0.18058,
+        "y_hi": 0.20185,
+        "y_err_minus": 0.01006,
+        "y_err_plus": 0.01121
+      },
+      "polygon_moments": {
+        "centroid_log10_kTe": 2.34119,
+        "centroid_log10_tau": -1.31663,
+        "sigma_log10_kTe": 0.00707,
+        "sigma_log10_tau": 0.02528,
+        "rho_logkTe_logtau": -0.89207,
+        "area_log10_dex2": 0.000583
+      },
+      "polygons_kTe_tau": [
+        [
+          [
+            219.24521,
+            0.046418
+          ],
+          [
+            219.18697,
+            0.046456
+          ],
+          [
+            218.59326,
+            0.046985
+          ],
+          [
+            217.81695,
+            0.047499
+          ],
+          [
+            217.76558,
+            0.047547
+          ],
+          [
+            217.70792,
+            0.047589
+          ],
+          [
+            217.18248,
+            0.048132
+          ],
+          [
+            216.48613,
+            0.048658
+          ],
+          [
+            216.44386,
+            0.048713
+          ],
+          [
+            216.35416,
+            0.048783
+          ],
+          [
+            215.90773,
+            0.049315
+          ],
+          [
+            215.4951,
+            0.049667
+          ],
+          [
+            215.33794,
+            0.049922
+          ],
+          [
+            214.9012,
+            0.05033
+          ],
+          [
+            214.75225,
+            0.050535
+          ],
+          [
+            214.63381,
+            0.050649
+          ],
+          [
+            214.38419,
+            0.051172
+          ],
+          [
+            214.05014,
+            0.051541
+          ],
+          [
+            214.07138,
+            0.05182
+          ],
+          [
+            213.76798,
+            0.05233
+          ],
+          [
+            214.22751,
+            0.052513
+          ],
+          [
+            214.4417,
+            0.052747
+          ],
+          [
+            214.9012,
+            0.052676
+          ],
+          [
+            215.0815,
+            0.052577
+          ],
+          [
+            216.35416,
+            0.052088
+          ],
+          [
+            216.48474,
+            0.052
+          ],
+          [
+            216.94143,
+            0.051761
+          ],
+          [
+            217.50428,
+            0.0514
+          ],
+          [
+            217.81695,
+            0.051263
+          ],
+          [
+            218.42587,
+            0.050799
+          ],
+          [
+            219.28963,
+            0.050304
+          ],
+          [
+            219.40489,
+            0.050208
+          ],
+          [
+            219.57854,
+            0.050092
+          ],
+          [
+            220.1345,
+            0.049607
+          ],
+          [
+            220.77227,
+            0.049198
+          ],
+          [
+            220.96577,
+            0.04902
+          ],
+          [
+            221.19142,
+            0.048855
+          ],
+          [
+            221.61386,
+            0.048427
+          ],
+          [
+            222.26493,
+            0.047952
+          ],
+          [
+            222.3669,
+            0.047847
+          ],
+          [
+            222.46005,
+            0.047772
+          ],
+          [
+            222.88876,
+            0.04726
+          ],
+          [
+            223.40848,
+            0.046825
+          ],
+          [
+            223.49319,
+            0.046685
+          ],
+          [
+            223.76769,
+            0.046435
+          ],
+          [
+            223.99643,
+            0.046111
+          ],
+          [
+            224.13984,
+            0.045971
+          ],
+          [
+            224.33549,
+            0.045533
+          ],
+          [
+            224.61333,
+            0.045218
+          ],
+          [
+            224.59335,
+            0.044958
+          ],
+          [
+            224.81763,
+            0.044566
+          ],
+          [
+            224.49937,
+            0.04437
+          ],
+          [
+            224.39863,
+            0.044123
+          ],
+          [
+            223.76769,
+            0.044114
+          ],
+          [
+            223.35049,
+            0.044303
+          ],
+          [
+            222.26493,
+            0.044634
+          ],
+          [
+            221.99889,
+            0.044804
+          ],
+          [
+            221.29102,
+            0.045143
+          ],
+          [
+            220.99211,
+            0.04533
+          ],
+          [
+            220.77227,
+            0.045422
+          ],
+          [
+            220.17611,
+            0.045874
+          ],
+          [
+            219.28963,
+            0.046381
+          ],
+          [
+            219.24521,
+            0.046418
+          ]
+        ]
+      ],
+      "has_2d_contour": true,
+      "contour_status": "closed_refined",
+      "sample_batch": "extra_13"
+    },
+    {
+      "index": 14,
       "source": "MR 2251-178",
       "acc_key": "MR 2251-178",
       "dir_name": "07_MR_2251-178",
@@ -15270,7 +15570,7 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 14,
+      "index": 15,
       "source": "Mrk 110",
       "acc_key": "Mrk 110",
       "dir_name": "08_Mrk_110",
@@ -16608,7 +16908,7 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 15,
+      "index": 16,
       "source": "Mrk 1148",
       "acc_key": "Mrk 1148",
       "dir_name": "09_Mrk_1148",
@@ -20832,7 +21132,7 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 16,
+      "index": 17,
       "source": "Mrk 279",
       "acc_key": "Mrk 279",
       "dir_name": "10_Mrk_279",
@@ -22384,7 +22684,7 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 17,
+      "index": 18,
       "source": "Mrk 509",
       "acc_key": "Mrk 509",
       "dir_name": "11_Mrk_509",
@@ -23120,7 +23420,7 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 18,
+      "index": 19,
       "source": "Mrk 766",
       "acc_key": "Mrk 766",
       "dir_name": "12_Mrk_766",
@@ -24524,10 +24824,10 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 19,
+      "index": 20,
       "source": "Mrk 841",
       "acc_key": "Mrk 841",
-      "dir_name": "19_Mrk_841",
+      "dir_name": "20_Mrk_841",
       "group_short": "Strict BLS1",
       "best_kTe": 259.6936,
       "best_tau": 0.085563,
@@ -26260,7 +26560,7 @@
       "sample_batch": "extra_13"
     },
     {
-      "index": 20,
+      "index": 21,
       "source": "Mrk 915",
       "acc_key": "Mrk 915",
       "dir_name": "13_Mrk_915",
@@ -26852,7 +27152,7 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 21,
+      "index": 22,
       "source": "Mrk 926",
       "acc_key": "Mrk 926",
       "dir_name": "14_Mrk_926",
@@ -28270,7 +28570,7 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 22,
+      "index": 23,
       "source": "NGC 1566",
       "acc_key": "NGC 1566",
       "dir_name": "15_NGC_1566",
@@ -28846,10 +29146,10 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 23,
+      "index": 24,
       "source": "NGC 2992",
       "acc_key": "NGC 2992",
-      "dir_name": "23_NGC_2992",
+      "dir_name": "24_NGC_2992",
       "group_short": "Strict BLS1",
       "best_kTe": 304.3732,
       "best_tau": 0.13952,
@@ -29216,7 +29516,7 @@
       "sample_batch": "extra_13"
     },
     {
-      "index": 24,
+      "index": 25,
       "source": "NGC 3227",
       "acc_key": "NGC 3227",
       "dir_name": "16_NGC_3227",
@@ -30040,10 +30340,10 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 25,
+      "index": 26,
       "source": "NGC 3516",
       "acc_key": "NGC 3516",
-      "dir_name": "25_NGC_3516",
+      "dir_name": "26_NGC_3516",
       "group_short": "Strict BLS1",
       "best_kTe": 57.4208,
       "best_tau": 1.40384,
@@ -31452,7 +31752,7 @@
       "sample_batch": "extra_13"
     },
     {
-      "index": 26,
+      "index": 27,
       "source": "NGC 3783",
       "acc_key": "NGC 3783",
       "dir_name": "17_NGC_3783",
@@ -33530,7 +33830,7 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 27,
+      "index": 28,
       "source": "NGC 4051",
       "acc_key": "NGC 4051",
       "dir_name": "18_NGC_4051",
@@ -34574,7 +34874,7 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 28,
+      "index": 29,
       "source": "NGC 4593",
       "acc_key": "NGC 4593",
       "dir_name": "19_NGC_4593",
@@ -35334,10 +35634,10 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 29,
+      "index": 30,
       "source": "NGC 5273",
       "acc_key": "NGC 5273",
-      "dir_name": "29_NGC_5273",
+      "dir_name": "30_NGC_5273",
       "group_short": "Strict BLS1",
       "best_kTe": 292.9902,
       "best_tau": 0.10853,
@@ -37490,7 +37790,7 @@
       "sample_batch": "extra_13"
     },
     {
-      "index": 30,
+      "index": 31,
       "source": "NGC 5548",
       "acc_key": "NGC 5548",
       "dir_name": "20_NGC_5548",
@@ -38286,7 +38586,7 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 31,
+      "index": 32,
       "source": "NGC 6814",
       "acc_key": "NGC 6814",
       "dir_name": "21_NGC_6814",
@@ -42114,10 +42414,10 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 32,
+      "index": 33,
       "source": "NGC 7314",
       "acc_key": "NGC 7314",
-      "dir_name": "32_NGC_7314",
+      "dir_name": "33_NGC_7314",
       "group_short": "Disputed NLS1/BLS1",
       "best_kTe": 237.4027,
       "best_tau": 0.069781,
@@ -42566,7 +42866,7 @@
       "sample_batch": "extra_13"
     },
     {
-      "index": 33,
+      "index": 34,
       "source": "NGC 7469",
       "acc_key": "NGC 7469",
       "dir_name": "22_NGC_7469",
@@ -43722,7 +44022,7 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 34,
+      "index": 35,
       "source": "NGC 931",
       "acc_key": "NGC 931",
       "dir_name": "23_NGC_931",
@@ -44534,7 +44834,7 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 35,
+      "index": 36,
       "source": "SWIFT J212745.6+565636",
       "acc_key": "SWIFT J212745.6+565636",
       "dir_name": "24_SWIFT_J212745.6+565636",
@@ -45830,7 +46130,7 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 36,
+      "index": 37,
       "source": "UGC 06728",
       "acc_key": "UGC 06728",
       "dir_name": "25_UGC_06728",
@@ -47150,10 +47450,10 @@
       "sample_batch": "original_27"
     },
     {
-      "index": 37,
+      "index": 38,
       "source": "WKK 1263",
       "acc_key": "WKK 1263",
-      "dir_name": "37_WKK_1263",
+      "dir_name": "38_WKK_1263",
       "group_short": "Strict BLS1",
       "best_kTe": 219.3689,
       "best_tau": 0.208714,
@@ -49928,7 +50228,7 @@
       "sample_batch": "extra_13"
     },
     {
-      "index": 38,
+      "index": 39,
       "source": "WKK 4438",
       "acc_key": "WKK 4438",
       "dir_name": "26_WKK_4438",

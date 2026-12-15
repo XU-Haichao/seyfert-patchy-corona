@@ -18,14 +18,14 @@ seyfert-patchy-corona/
 ├── main.ipynb                                   # Main results, Figs. 1-7, Fig. B1 & diagnostics
 ├── source_regions_and_multiepoch_fits.ipynb     # 27-source regions, multi-epoch fits & 1sigma contours
 ├── data/                                        # Irreducible upstream XSPEC & compPSc inputs
-│   ├── sample_classification_and_groups.csv     # Unified primary sample (39 synced: 27 + 12 extra13)
-│   ├── all_2d_chi2_grids.json.gz                # Full 2D Delta-chi2 grids for all 39 contour-complete AGNs
-│   ├── extra13_sync_manifest.json               # Live sync audit & HPC progress manifest
+│   ├── sample_classification_and_groups.csv     # Unified complete primary sample (40/40: 27 + 13 extra13)
+│   ├── all_2d_chi2_grids.json.gz                # Full 2D Delta-chi2 grids for all 40 contour-complete AGNs
+│   ├── extra13_sync_manifest.json               # Live sync audit & HPC completion manifest (40/40)
 │   ├── gamma_24x24_grid.json                    # Exact compPSc Gamma_{2-10}(kTe, tau_T) 24x24 grid
-│   ├── sources_broadband_ratios.json            # Exact compPSc+reflect L_comp^up / L_{2-10} ratios (39 sources)
+│   ├── sources_broadband_ratios.json            # Exact compPSc+reflect L_comp^up / L_{2-10} ratios (40 sources)
 │   ├── dloc_g_pair_balance_5eV.csv              # Patchy-slab thermal pair-balance tracks (compPSc)
 │   ├── hemisphere_pair_balance_5eV.csv          # Hemisphere pair-balance reference curve (compPSc)
-│   ├── pair_cooling_ratios.csv                  # Pair vs inverse-Compton cooling diagnostics (compPSc, 39 sources)
+│   ├── pair_cooling_ratios.csv                  # Pair vs inverse-Compton cooling diagnostics (compPSc, 40 sources)
 │   ├── sample27_classification_and_groups.csv   # Original 27-source gallery metadata
 │   ├── unfolded27_plotdata.json.gz              # Multi-epoch unfolded spectra (original 27-source gallery)
 │   ├── regions_240groups_manifest.json          # Provenance manifest for original 240 pointed groups
@@ -64,5 +64,5 @@ jupyter notebook main.ipynb
 
 ## Key Data Highlights
 
-- **Primary sample (39 synced / 40 target)**: 27 original + 12 converged completeness-audit additions (`BLS1`: 18, `CLAGN`: 11, `Disputed`: 4, `Core NLS1`: 6; 1 remaining Core NLS1 `MCG -06-30-015` currently being optimized on HPC). Our primary broad-line **Non-NLS1** sample is defined strictly as the non-disputed broad-line objects (**18 BLS1 + 11 CLAGN = 29 AGNs**, excluding both the 6 Core NLS1s and the 4 optical-classification-disputed sources: `MCG +04-22-042`, `Mrk 110`, `NGC 7314`, `UGC 06728`). **All 39/39 synced sources** have completed closed 2D $1\sigma$ contours entering the exact 2D profile-likelihood HBM (`All` $N=39$, strict `Non-NLS1` $N=29$, `Core NLS1` $N=6$).
+- **Complete primary sample (40/40 converged & 2D-contour-complete)**: 27 original + 13 completeness-audit additions (`BLS1`: 18, `CLAGN`: 11, `Disputed`: 4, `Core NLS1`: 7). Our primary broad-line **Non-NLS1** sample is defined strictly as the non-disputed broad-line objects (**18 BLS1 + 11 CLAGN = 29 AGNs**, excluding both the 7 Core NLS1s and the 4 optical-classification-disputed sources: `MCG +04-22-042`, `Mrk 110`, `NGC 7314`, `UGC 06728`). **All 40/40 sources** have completed closed 2D $1\sigma$ contours entering the exact 2D profile-likelihood HBM (`All` $N=40$, strict `Non-NLS1` $N=29$, `Core NLS1` $N=7$).
 - **Exact radiative-transfer maps (`data/rt_maps/`)**: $36 \times 36$ logarithmic grids over $kT_{\rm e}\in[10, 500]\,\mathrm{keV}$ and $\tau_{\rm T}\in[0.01, 10]$ computed with the accelerated 2D-DSA GMRES `compPSc` solver (100% convergence, GMRES residual $<10^{-9}$) for $kT_{\rm bb}=5\,\mathrm{eV}$ and $10\,\mathrm{eV}$, plus seven full $36\times 36$ ionized `ireflect` albedo cross-checks ($\xi=10\text{--}1000\,\mathrm{erg\,cm\,s^{-1}}$, $T_{\rm disc}=3\times 10^4\text{--}10^6\,\mathrm{K}$).

@@ -1,19 +1,18 @@
 {
-  "synced_utc": "2026-12-14T02:43:03.366575+00:00",
-  "n_total": 39,
+  "synced_utc": "2026-12-15T11:45:53.404542+00:00",
+  "n_total": 40,
   "n_original": 27,
-  "n_extra_synced": 12,
-  "n_extra_pending_fit": 1,
-  "extra_pending_fit": [
-    "MCG -06-30-015"
-  ],
-  "n_closed_2d_contours": 39,
+  "n_extra_synced": 13,
+  "n_extra_pending_fit": 0,
+  "extra_pending_fit": [],
+  "n_closed_2d_contours": 40,
   "n_pending_2d_contours": 0,
   "extra_contour_complete": [
     "ESO 362-18",
     "MCG +08-11-011",
     "NGC 3516",
     "WKK 1263",
+    "MCG -06-30-015",
     "NGC 5273",
     "Mrk 841",
     "ESO 141- G 055",
@@ -25,18 +24,18 @@
   ],
   "extra_contour_pending": [],
   "counts_all": {
-    "All": 39,
+    "All": 40,
     "Non_NLS1": 33,
-    "Core_NLS1": 6,
+    "Core_NLS1": 7,
     "Confirmed_CLAGN": 11,
     "Disputed_NLS1": 4
   },
   "counts_hbm_2d": {
-    "All": 39,
+    "All": 40,
     "Non_NLS1": 33,
-    "Core_NLS1": 6,
+    "Core_NLS1": 7,
     "Disputed_NLS1": 4
   },
-  "broadband_ratios_count": 39,
+  "broadband_ratios_count": 40,
   "alerts": []
 }

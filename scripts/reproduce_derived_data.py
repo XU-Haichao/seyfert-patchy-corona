@@ -606,7 +606,7 @@ def _build_importance_samples():
         U_list.append(u_s)
         W_list.append(w_s)
         audit.append({"source": src, "mean_u": mu_u, "mean_w": mu_w, "cov_uw": cov_uw.tolist()})
-        in_non.append(row.get("in_non_nls1", row.get("in_non_nls1_22")) == "True")
+        in_non.append(row.get("in_non_nls1_incl_disputed", row.get("in_non_nls1", row.get("in_non_nls1_22"))) == "True")
         in_core.append(row.get("in_core_nls1", row.get("in_core_nls1_5")) == "True")
         is_disp.append(row.get("is_disputed_nls1") == "True")
     return (
@@ -762,14 +762,25 @@ def reproduce_ireflect(hbm_state=None) -> None:
 
     idx_non = np.where(in_strict)[0]
     m_base = SlabEquilibriumModel(seed_eV=5)
+
+    # Compute empirical Strict Non-NLS1 ridge y and HBM median (d, g) dynamically
+    sample_rows = list(csv.DictReader((DATA / "sample_classification_and_groups.csv").open()))
+    strict_y = [float(r["y_slab"]) for r in sample_rows
+                if (r.get("in_non_nls1") == "True") and (r.get("is_disputed_nls1") != "True")]
+    y_ridge = float(np.mean(strict_y))
+    ref_fid = hbm_v3["main_5eV"]["strict_bls1_19"]["fiducial"]
+    ref_cg = hbm_v3["main_5eV"]["strict_bls1_19"]["global_Cg"]
+    d_med = float(ref_fid["d_loc_q"][2])
+    g_med = float(ref_fid["g_q"][2])
+
     kt_ridge = np.geomspace(15.0, 450.0, 80)
-    tau_ridge = tau_for_y(kt_ridge, 0.629)
+    tau_ridge = tau_for_y(kt_ridge, y_ridge)
     lk_r, lt_r = np.log10(kt_ridge), np.log10(tau_ridge)
     a_ref_ridge = np.clip(m_base._spl_a(lt_r, lk_r, grid=False), 0.0, 1.0)
 
     ref_curves = {
         lbl: np.array([m_base.solve_tau(k, d_v, g_v) for k in kt_ridge])
-        for lbl, d_v, g_v in [("non_nls1_med", 0.116, 0.106), ("passive_g02", 0.0, 0.20), ("moderate_d05_g03", 0.5, 0.3)]
+        for lbl, d_v, g_v in [("non_nls1_med", d_med, g_med), ("passive_g02", 0.0, 0.20), ("moderate_d05_g03", 0.5, 0.3)]
     }
 
     cases_meta = [
@@ -784,10 +795,9 @@ def reproduce_ireflect(hbm_state=None) -> None:
     hbm_cases = {"xi100_T5p8e4", "xi100_T3e5", "xi100_T1e6", "xi1000_T5p8e4"}
     u_nodes = np.linspace(np.log10(10.0), np.log10(500.0), 81)
 
-    ref_fid = hbm_v3["main_5eV"]["strict_bls1_19"]["fiducial"]
-    ref_cg = hbm_v3["main_5eV"]["strict_bls1_19"]["global_Cg"]
     summary = {
-        "ridge_y_slab": 0.629,
+        "ridge_y_slab": round(y_ridge, 4),
+        "ref_d_g_median": [round(d_med, 4), round(g_med, 4)],
         "ridge_kTe_range_keV": [15.0, 450.0],
         "n_non_nls1_hbm": int(len(idx_non)),
         "reflect_ridge_albedo": {
@@ -814,7 +824,7 @@ def reproduce_ireflect(hbm_state=None) -> None:
         rel_1ma = ((1.0 - a_i_ridge) / (1.0 - a_ref_ridge) - 1.0) * 100.0
 
         eq_shifts = {}
-        for lbl, d_v, g_v in [("non_nls1_med", 0.116, 0.106), ("passive_g02", 0.0, 0.20), ("moderate_d05_g03", 0.5, 0.3)]:
+        for lbl, d_v, g_v in [("non_nls1_med", d_med, g_med), ("passive_g02", 0.0, 0.20), ("moderate_d05_g03", 0.5, 0.3)]:
             ti = np.array([m_i.solve_tau(k, d_v, g_v) for k in kt_ridge])
             dlogt = np.log10(ti / ref_curves[lbl])
             eq_shifts[lbl] = {

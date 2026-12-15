@@ -18,7 +18,8 @@ seyfert-patchy-corona/
 ├── main.ipynb                                   # Main results, Figs. 1-7, Fig. B1 & diagnostics
 ├── source_regions_and_multiepoch_fits.ipynb     # 27-source regions, multi-epoch fits & 1sigma contours
 ├── data/                                        # Irreducible upstream XSPEC & compPSc inputs
-│   ├── sample_classification_and_groups.csv     # Unified complete primary sample (40/40: 27 + 13 extra13)
+│   ├── sample_classification_and_groups.csv     # Unified complete primary sample (40/40; in_non_nls1 = strict 29)
+│   ├── observations_log_40sources.csv           # Complete pointed X-ray observation log (165 epochs across all 40 AGNs)
 │   ├── all_2d_chi2_grids.json.gz                # Full 2D Delta-chi2 grids for all 40 contour-complete AGNs
 │   ├── extra13_sync_manifest.json               # Live sync audit & HPC completion manifest (40/40)
 │   ├── gamma_24x24_grid.json                    # Exact compPSc Gamma_{2-10}(kTe, tau_T) 24x24 grid
@@ -43,8 +44,8 @@ seyfert-patchy-corona/
 │   └── contours_1sigma/                         # 27 individual smoothed 2D likelihood + 1sigma contours
 ├── models/
 │   └── comppsc_xspec/                           # Patched XSPEC Fortran compPSc local model & patch notes
-├── scripts/                                     # Reproducible analysis, HBM, RT & figure scripts
-├── tables/                                      # Publication LaTeX tables (Tables 1-3)
+├── scripts/                                     # Standalone repo-relative scripts (plot_style, reproduce_derived_data, build_tables)
+├── tables/                                      # Publication LaTeX tables (Tables 1-3, complete 40-AGN sample)
 └── requirements.txt
 ```
 

@@ -1,11 +1,11 @@
 {
   "synced_utc": "2026-12-15T11:45:53.404542+00:00",
-  "n_total": 40,
+  "n_total": 39,
   "n_original": 27,
-  "n_extra_synced": 13,
+  "n_extra_synced": 12,
   "n_extra_pending_fit": 0,
   "extra_pending_fit": [],
-  "n_closed_2d_contours": 40,
+  "n_closed_2d_contours": 39,
   "n_pending_2d_contours": 0,
   "extra_contour_complete": [
     "ESO 362-18",
@@ -18,24 +18,30 @@
     "ESO 141- G 055",
     "2MASX J19373299-0613046",
     "AX J1737.4-2907",
-    "NGC 2992",
     "NGC 7314",
     "HE 1136-2304"
   ],
   "extra_contour_pending": [],
   "counts_all": {
-    "All": 40,
-    "Non_NLS1": 33,
+    "All": 39,
+    "Strict_Non_NLS1": 28,
+    "Non_NLS1_incl_Disputed": 32,
     "Core_NLS1": 7,
-    "Confirmed_CLAGN": 11,
+    "Confirmed_CLAGN": 10,
     "Disputed_NLS1": 4
   },
   "counts_hbm_2d": {
-    "All": 40,
-    "Non_NLS1": 33,
+    "All": 39,
+    "Strict_Non_NLS1": 28,
+    "Non_NLS1_incl_Disputed": 32,
     "Core_NLS1": 7,
+    "Confirmed_CLAGN": 10,
     "Disputed_NLS1": 4
   },
-  "broadband_ratios_count": 40,
-  "alerts": []
+  "broadband_ratios_count": 39,
+  "alerts": [],
+  "logEdd_cut": -2.5,
+  "excluded_below_logEdd_cut": [
+    "NGC 2992"
+  ]
 }

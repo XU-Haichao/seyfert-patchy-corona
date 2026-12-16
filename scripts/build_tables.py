@@ -5,8 +5,8 @@ Usage (from repository root):
     python scripts/build_tables.py
 
 Outputs:
-    tables/table1_sample40_properties.tex   # 40-AGN optical/BASS properties & X-ray epochs
-    tables/table2_sample40_fit_results.tex  # 40-AGN compPSc fits & 2D 1-sigma contour bounds
+    tables/table1_sample39_properties.tex   # 39-AGN optical/BASS properties & X-ray epochs
+    tables/table2_sample39_fit_results.tex  # 39-AGN compPSc fits & 2D 1-sigma contour bounds
     tables/table3_hbm_posteriors.tex        # 2D profile-likelihood HBM posteriors & cross-checks
 """
 from __future__ import annotations
@@ -40,8 +40,8 @@ def build_table1(df: pd.DataFrame) -> None:
     lines = [
         r"\begin{table*}",
         r"\centering",
-        r"\caption{Complete primary sample of 40 radio-quiet Type-1 Seyfert galaxies selected from BASS DR2, their optical taxonomy, broad Balmer-line widths, and multi-epoch broadband X-ray datasets.}",
-        r"\label{tab:sample40_properties}",
+        r"\caption{Complete primary sample of 39 radio-quiet Type-1 Seyfert galaxies ($\log\lambda_{\rm Edd} \ge -2.5$) selected from BASS DR2, their optical taxonomy, broad Balmer-line widths, and multi-epoch broadband X-ray datasets.}",
+        r"\label{tab:sample39_properties}",
         r"\renewcommand{\arraystretch}{1.12}",
         r"\begin{tabular}{rlclcccccc}",
         r"\hline",
@@ -70,12 +70,12 @@ def build_table1(df: pd.DataFrame) -> None:
         r"\hline",
         r"\end{tabular}",
         r"\begin{flushleft}",
-        r"\footnotesize Notes: Our primary strict Non-NLS1 sample comprises the 29 non-disputed broad-line Seyfert 1s (18 BLS1 + 11 confirmed optical CLAGN), excluding both the 7 Core NLS1s and the 4 optical-classification-disputed objects marked with $^{\dagger}$ (MCG~+04-22-042, Mrk~110, NGC~7314, UGC~06728). Column densities marked $^{\rm u}$ denote BASS DR2 upper limits. Broad Balmer $\mathrm{FWHM}(\mathrm{H}\alpha)$ and $\mathrm{FWHM}(\mathrm{H}\beta)$ are direct BASS DR2 measurements (Mej\'ia-Restrepo et al. 2022); `---' denotes intermediate-type sources without direct broad $\mathrm{H}\beta$ detections.",
+        r"\footnotesize Notes: Our primary strict Non-NLS1 sample comprises the 28 non-disputed broad-line Seyfert 1s (18 BLS1 + 10 confirmed optical CLAGN) satisfying $\log\lambda_{\rm Edd} \ge -2.5$, excluding both the 7 Core NLS1s and the 4 optical-classification-disputed objects marked with $^{\dagger}$ (MCG~+04-22-042, Mrk~110, NGC~7314, UGC~06728). Column densities marked $^{\rm u}$ denote BASS DR2 upper limits. Broad Balmer $\mathrm{FWHM}(\mathrm{H}\alpha)$ and $\mathrm{FWHM}(\mathrm{H}\beta)$ are direct BASS DR2 measurements (Mej\'ia-Restrepo et al. 2022); `---' denotes intermediate-type sources without direct broad $\mathrm{H}\beta$ detections.",
         r"\end{flushleft}",
         r"\end{table*}",
         "",
     ]
-    p = OUT_DIR / "table1_sample40_properties.tex"
+    p = OUT_DIR / "table1_sample39_properties.tex"
     p.write_text("\n".join(lines))
     print(f"Wrote {p} ({len(df)} sources)")
 
@@ -91,8 +91,8 @@ def build_table2(df: pd.DataFrame, cs: pd.DataFrame, bb: dict) -> None:
     lines = [
         r"\begin{table*}",
         r"\centering",
-        r"\caption{Broadband multi-epoch slab-\texttt{compPSc} spectral-fitting results and exact 2D $1\sigma$ ($\Delta\chi^2=2.30$) contour intervals for all 40 primary Seyfert 1 AGNs.}",
-        r"\label{tab:sample40_fit_results}",
+        r"\caption{Broadband multi-epoch slab-\texttt{compPSc} spectral-fitting results and exact 2D $1\sigma$ ($\Delta\chi^2=2.30$) contour intervals for all 39 primary Seyfert 1 AGNs ($\log\lambda_{\rm Edd} \ge -2.5$).}",
+        r"\label{tab:sample39_fit_results}",
         r"\renewcommand{\arraystretch}{1.15}",
         r"\begin{tabular}{rlccccccc}",
         r"\hline",
@@ -118,7 +118,7 @@ def build_table2(df: pd.DataFrame, cs: pd.DataFrame, bb: dict) -> None:
         r"\end{table*}",
         "",
     ]
-    p = OUT_DIR / "table2_sample40_fit_results.tex"
+    p = OUT_DIR / "table2_sample39_fit_results.tex"
     p.write_text("\n".join(lines))
     print(f"Wrote {p} ({len(m)} sources)")
 

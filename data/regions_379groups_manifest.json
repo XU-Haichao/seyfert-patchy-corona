@@ -1,6 +1,6 @@
 {
-  "total_sources": 27,
-  "total_pointed_groups": 240,
+  "total_sources": 39,
+  "total_pointed_groups": 379,
   "sources": [
     {
       "index": 0,
@@ -167,7 +167,53 @@
       ]
     },
     {
-      "index": 2,
+      "source": "2MASX J19373299-0613046",
+      "dir_name": "02_2MASX_J19373299-0613046",
+      "n_epochs": 2,
+      "n_pointed_groups": 4,
+      "contact_sheet": "figures/regions/02_2MASX_J19373299-0613046_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101003002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 0,
+          "date_obs": "2015-10-01",
+          "exposure_s": 65520.7
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101003002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 0,
+          "date_obs": "2015-10-01",
+          "exposure_s": 65415.8
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60702018006",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 1,
+          "date_obs": "2022-03-14",
+          "exposure_s": 172611.5
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60702018006",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 1,
+          "date_obs": "2022-03-14",
+          "exposure_s": 170910.2
+        }
+      ],
+      "index": 2
+    },
+    {
+      "index": 3,
       "source": "2MASXi J1802473-145454",
       "dir_name": "02_2MASXi_J1802473-145454",
       "n_epochs": 1,
@@ -195,7 +241,7 @@
       ]
     },
     {
-      "index": 3,
+      "index": 4,
       "source": "Ark 120",
       "dir_name": "03_Ark_120",
       "n_epochs": 4,
@@ -304,7 +350,289 @@
       ]
     },
     {
-      "index": 4,
+      "source": "AX J1737.4-2907",
+      "dir_name": "05_AX_J1737.4-2907",
+      "n_epochs": 3,
+      "n_pointed_groups": 7,
+      "contact_sheet": "figures/regions/05_AX_J1737.4-2907_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60061279002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 0,
+          "date_obs": "2014-09-16",
+          "exposure_s": 20288.1
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60061279002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 0,
+          "date_obs": "2014-09-16",
+          "exposure_s": 20203.4
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60301010002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 1,
+          "date_obs": "2018-05-28",
+          "exposure_s": 26020.3
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60301010002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 1,
+          "date_obs": "2018-05-28",
+          "exposure_s": 25957.2
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0550451501",
+          "instrument": "EMOS1",
+          "unit": "1688_0550451501_EMOS1_S001_ImagingEvts",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 16969.7
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0550451501",
+          "instrument": "EMOS2",
+          "unit": "1688_0550451501_EMOS2_S002_ImagingEvts",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 17066.5
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0550451501",
+          "instrument": "EPN",
+          "unit": "1688_0550451501_EPN_S003_ImagingEvts",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 5508.7
+        }
+      ],
+      "index": 5
+    },
+    {
+      "source": "ESO 141- G 055",
+      "dir_name": "06_ESO_141-_G_055",
+      "n_epochs": 5,
+      "n_pointed_groups": 16,
+      "contact_sheet": "figures/regions/06_ESO_141-_G_055_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60201042002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 0,
+          "date_obs": "2016-07-15",
+          "exposure_s": 93007.8
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60201042002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 0,
+          "date_obs": "2016-07-15",
+          "exposure_s": 92870.4
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0503750101",
+          "instrument": "EMOS1",
+          "unit": "1445_0503750101_EMOS1_S004_ImagingEvts",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 78063.9
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0503750101",
+          "instrument": "EMOS2",
+          "unit": "1445_0503750101_EMOS2_S007_ImagingEvts",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 78092.4
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0503750301",
+          "instrument": "EMOS1",
+          "unit": "1435_0503750301_EMOS1_S004_ImagingEvts",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 29777.1
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0503750301",
+          "instrument": "EMOS2",
+          "unit": "1435_0503750301_EMOS2_S007_ImagingEvts",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 29796.9
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0503750301",
+          "instrument": "EPN",
+          "unit": "1435_0503750301_EPN_U002_ImagingEvts",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 17459.2
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0503750401",
+          "instrument": "EMOS1",
+          "unit": "1435_0503750401_EMOS1_U002_ImagingEvts",
+          "epoch": 3,
+          "date_obs": "",
+          "exposure_s": 23455.8
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0503750401",
+          "instrument": "EMOS2",
+          "unit": "1435_0503750401_EMOS2_U002_ImagingEvts",
+          "epoch": 3,
+          "date_obs": "",
+          "exposure_s": 22572.6
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0503750401",
+          "instrument": "EPN",
+          "unit": "1435_0503750401_EPN_U002_ImagingEvts",
+          "epoch": 3,
+          "date_obs": "",
+          "exposure_s": 14194.6
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0503750501",
+          "instrument": "EMOS1",
+          "unit": "1436_0503750501_EMOS1_S004_ImagingEvts",
+          "epoch": 4,
+          "date_obs": "",
+          "exposure_s": 19719.7
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0503750501",
+          "instrument": "EMOS1",
+          "unit": "1436_0503750501_EMOS1_U002_ImagingEvts",
+          "epoch": 4,
+          "date_obs": "",
+          "exposure_s": 21650.7
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0503750501",
+          "instrument": "EMOS2",
+          "unit": "1436_0503750501_EMOS2_S007_ImagingEvts",
+          "epoch": 4,
+          "date_obs": "",
+          "exposure_s": 19711.3
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0503750501",
+          "instrument": "EMOS2",
+          "unit": "1436_0503750501_EMOS2_U002_ImagingEvts",
+          "epoch": 4,
+          "date_obs": "",
+          "exposure_s": 21851.3
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0503750501",
+          "instrument": "EPN",
+          "unit": "1436_0503750501_EPN_S003_ImagingEvts",
+          "epoch": 4,
+          "date_obs": "",
+          "exposure_s": 16550.1
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0503750501",
+          "instrument": "EPN",
+          "unit": "1436_0503750501_EPN_U002_ImagingEvts",
+          "epoch": 4,
+          "date_obs": "",
+          "exposure_s": 1220.2
+        }
+      ],
+      "index": 6
+    },
+    {
+      "source": "ESO 362-18",
+      "dir_name": "07_ESO_362-18",
+      "n_epochs": 1,
+      "n_pointed_groups": 5,
+      "contact_sheet": "figures/regions/07_ESO_362-18_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60201046002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 0,
+          "date_obs": "2016-09-24",
+          "exposure_s": 101904.6
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60201046002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 0,
+          "date_obs": "2016-09-24",
+          "exposure_s": 101558.0
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0790810101",
+          "instrument": "EMOS1",
+          "unit": "3076_0790810101_EMOS1_S001_ImagingEvts",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 115820.5
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0790810101",
+          "instrument": "EMOS2",
+          "unit": "3076_0790810101_EMOS2_S002_ImagingEvts",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 115755.9
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0790810101",
+          "instrument": "EPN",
+          "unit": "3076_0790810101_EPN_S003_ImagingEvts",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 83479.7
+        }
+      ],
+      "index": 7
+    },
+    {
+      "index": 8,
       "source": "Fairall 9",
       "dir_name": "04_Fairall_9",
       "n_epochs": 2,
@@ -368,7 +696,62 @@
       ]
     },
     {
-      "index": 5,
+      "source": "HE 1136-2304",
+      "dir_name": "09_HE_1136-2304",
+      "n_epochs": 2,
+      "n_pointed_groups": 5,
+      "contact_sheet": "figures/regions/09_HE_1136-2304_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "80002031003",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 0,
+          "date_obs": "2014-07-02",
+          "exposure_s": 63565.2
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "80002031003",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 0,
+          "date_obs": "2014-07-02",
+          "exposure_s": 63520.4
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0741260101",
+          "instrument": "EMOS1",
+          "unit": "2667_0741260101_EMOS1_S001_ImagingEvts",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 98112.5
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0741260101",
+          "instrument": "EMOS2",
+          "unit": "2667_0741260101_EMOS2_S002_ImagingEvts",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 97921.8
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0741260101",
+          "instrument": "EPN",
+          "unit": "2667_0741260101_EPN_S003_ImagingEvts",
+          "epoch": 1,
+          "date_obs": "",
+          "exposure_s": 71179.2
+        }
+      ],
+      "index": 9
+    },
+    {
+      "index": 10,
       "source": "IC 4329A",
       "dir_name": "05_IC_4329A",
       "n_epochs": 8,
@@ -549,7 +932,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 11,
       "source": "MCG +04-22-042",
       "dir_name": "06_MCG_+04-22-042",
       "n_epochs": 2,
@@ -595,7 +978,639 @@
       ]
     },
     {
-      "index": 7,
+      "source": "MCG +08-11-011",
+      "dir_name": "12_MCG_+08-11-011",
+      "n_epochs": 4,
+      "n_pointed_groups": 13,
+      "contact_sheet": "figures/regions/12_MCG_+08-11-011_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60201027002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 0,
+          "date_obs": "2016-08-16",
+          "exposure_s": 97920.8
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60201027002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 0,
+          "date_obs": "2016-08-16",
+          "exposure_s": 97775.8
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "90701640002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 1,
+          "date_obs": "2021-12-18",
+          "exposure_s": 24999.8
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "90701640002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 1,
+          "date_obs": "2021-12-18",
+          "exposure_s": 24779.6
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0201930201",
+          "instrument": "EMOS1",
+          "unit": "0794_0201930201_EMOS1_S007_ImagingEvts",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 30983.2
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0201930201",
+          "instrument": "EMOS2",
+          "unit": "0794_0201930201_EMOS2_S008_ImagingEvts",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 33130.7
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0201930201",
+          "instrument": "EPN",
+          "unit": "0794_0201930201_EPN_S009_ImagingEvts",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 26553.1
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702112010",
+          "instrument": "XIS0",
+          "unit": "ae702112010xi0_0_3x3n066a_cl",
+          "epoch": 3,
+          "date_obs": "2007-09-17",
+          "exposure_s": 75855.2
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702112010",
+          "instrument": "XIS0",
+          "unit": "ae702112010xi0_0_5x5n066a_cl",
+          "epoch": 3,
+          "date_obs": "2007-09-17",
+          "exposure_s": 22892.9
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702112010",
+          "instrument": "XIS1",
+          "unit": "ae702112010xi1_0_3x3n069b_cl",
+          "epoch": 3,
+          "date_obs": "2007-09-17",
+          "exposure_s": 75863.2
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702112010",
+          "instrument": "XIS1",
+          "unit": "ae702112010xi1_0_5x5n069b_cl",
+          "epoch": 3,
+          "date_obs": "2007-09-17",
+          "exposure_s": 22892.9
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702112010",
+          "instrument": "XIS3",
+          "unit": "ae702112010xi3_0_3x3n066a_cl",
+          "epoch": 3,
+          "date_obs": "2007-09-17",
+          "exposure_s": 75871.2
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "702112010",
+          "instrument": "XIS3",
+          "unit": "ae702112010xi3_0_5x5n066a_cl",
+          "epoch": 3,
+          "date_obs": "2007-09-17",
+          "exposure_s": 22892.9
+        }
+      ],
+      "index": 12
+    },
+    {
+      "source": "MCG -06-30-015",
+      "dir_name": "13_MCG_-06-30-015",
+      "n_epochs": 12,
+      "n_pointed_groups": 55,
+      "contact_sheet": "figures/regions/13_MCG_-06-30-015_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001047002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 0,
+          "date_obs": "2013-01-29",
+          "exposure_s": 23267.5
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001047002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 0,
+          "date_obs": "2013-01-29",
+          "exposure_s": 23251.6
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001047003",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 1,
+          "date_obs": "2013-01-30",
+          "exposure_s": 127219.0
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001047003",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 1,
+          "date_obs": "2013-01-30",
+          "exposure_s": 127051.7
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001047005",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 2,
+          "date_obs": "2013-02-02",
+          "exposure_s": 29643.1
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60001047005",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 2,
+          "date_obs": "2013-02-02",
+          "exposure_s": 29612.4
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0029740101",
+          "instrument": "EMOS1",
+          "unit": "0301_0029740101_EMOS1_S001_ImagingEvts",
+          "epoch": 3,
+          "date_obs": "",
+          "exposure_s": 65794.9
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0029740101",
+          "instrument": "EMOS2",
+          "unit": "0301_0029740101_EMOS2_S002_ImagingEvts",
+          "epoch": 3,
+          "date_obs": "",
+          "exposure_s": 66277.6
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0029740101",
+          "instrument": "EPN",
+          "unit": "0301_0029740101_EPN_S003_ImagingEvts",
+          "epoch": 3,
+          "date_obs": "",
+          "exposure_s": 58424.6
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0029740701",
+          "instrument": "EMOS1",
+          "unit": "0302_0029740701_EMOS1_S001_ImagingEvts",
+          "epoch": 4,
+          "date_obs": "",
+          "exposure_s": 107551.8
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0029740701",
+          "instrument": "EMOS2",
+          "unit": "0302_0029740701_EMOS2_S002_ImagingEvts",
+          "epoch": 4,
+          "date_obs": "",
+          "exposure_s": 110025.3
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0029740701",
+          "instrument": "EPN",
+          "unit": "0302_0029740701_EPN_S003_ImagingEvts",
+          "epoch": 4,
+          "date_obs": "",
+          "exposure_s": 85636.9
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0029740801",
+          "instrument": "EMOS1",
+          "unit": "0303_0029740801_EMOS1_S001_ImagingEvts",
+          "epoch": 5,
+          "date_obs": "",
+          "exposure_s": 118814.0
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0029740801",
+          "instrument": "EMOS2",
+          "unit": "0303_0029740801_EMOS2_S002_ImagingEvts",
+          "epoch": 5,
+          "date_obs": "",
+          "exposure_s": 119194.8
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0029740801",
+          "instrument": "EPN",
+          "unit": "0303_0029740801_EPN_S003_ImagingEvts",
+          "epoch": 5,
+          "date_obs": "",
+          "exposure_s": 86847.5
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0111570101",
+          "instrument": "EMOS2",
+          "unit": "0108_0111570101_EMOS2_S002_ImagingEvts",
+          "epoch": 6,
+          "date_obs": "",
+          "exposure_s": 40841.7
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0111570101",
+          "instrument": "EPN",
+          "unit": "0108_0111570101_EPN_S003_ImagingEvts",
+          "epoch": 6,
+          "date_obs": "",
+          "exposure_s": 28826.7
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0111570201",
+          "instrument": "EMOS2",
+          "unit": "0108_0111570201_EMOS2_S002_ImagingEvts",
+          "epoch": 7,
+          "date_obs": "",
+          "exposure_s": 50519.4
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0111570201",
+          "instrument": "EPN",
+          "unit": "0108_0111570201_EPN_S003_ImagingEvts",
+          "epoch": 7,
+          "date_obs": "",
+          "exposure_s": 37446.7
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "100004010",
+          "instrument": "XIS0",
+          "unit": "ae100004010xi0_0_2x2n000c_cl",
+          "epoch": 8,
+          "date_obs": "2005-08-18",
+          "exposure_s": 160.0
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "100004010",
+          "instrument": "XIS0",
+          "unit": "ae100004010xi0_0_3x3n000c_cl",
+          "epoch": 8,
+          "date_obs": "2005-08-18",
+          "exposure_s": 30866.2
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "100004010",
+          "instrument": "XIS0",
+          "unit": "ae100004010xi0_0_5x5n000c_cl",
+          "epoch": 8,
+          "date_obs": "2005-08-18",
+          "exposure_s": 15674.7
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "100004010",
+          "instrument": "XIS1",
+          "unit": "ae100004010xi1_0_2x2n001b_cl",
+          "epoch": 8,
+          "date_obs": "2005-08-18",
+          "exposure_s": 160.0
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "100004010",
+          "instrument": "XIS1",
+          "unit": "ae100004010xi1_0_3x3n001b_cl",
+          "epoch": 8,
+          "date_obs": "2005-08-18",
+          "exposure_s": 35082.2
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "100004010",
+          "instrument": "XIS1",
+          "unit": "ae100004010xi1_0_5x5n001b_cl",
+          "epoch": 8,
+          "date_obs": "2005-08-18",
+          "exposure_s": 15674.7
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "100004010",
+          "instrument": "XIS2",
+          "unit": "ae100004010xi2_0_2x2n000c_cl",
+          "epoch": 8,
+          "date_obs": "2005-08-18",
+          "exposure_s": 160.0
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "100004010",
+          "instrument": "XIS2",
+          "unit": "ae100004010xi2_0_3x3n000c_cl",
+          "epoch": 8,
+          "date_obs": "2005-08-18",
+          "exposure_s": 30864.0
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "100004010",
+          "instrument": "XIS2",
+          "unit": "ae100004010xi2_0_5x5n000c_cl",
+          "epoch": 8,
+          "date_obs": "2005-08-18",
+          "exposure_s": 15674.7
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "100004010",
+          "instrument": "XIS3",
+          "unit": "ae100004010xi3_0_2x2n000c_cl",
+          "epoch": 8,
+          "date_obs": "2005-08-18",
+          "exposure_s": 160.0
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "100004010",
+          "instrument": "XIS3",
+          "unit": "ae100004010xi3_0_3x3n000c_cl",
+          "epoch": 8,
+          "date_obs": "2005-08-18",
+          "exposure_s": 30890.7
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "100004010",
+          "instrument": "XIS3",
+          "unit": "ae100004010xi3_0_5x5n000c_cl",
+          "epoch": 8,
+          "date_obs": "2005-08-18",
+          "exposure_s": 15674.7
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007010",
+          "instrument": "XIS0",
+          "unit": "ae700007010xi0_0_3x3n000a_cl",
+          "epoch": 9,
+          "date_obs": "2006-01-10",
+          "exposure_s": 80179.2
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007010",
+          "instrument": "XIS0",
+          "unit": "ae700007010xi0_0_5x5n000a_cl",
+          "epoch": 9,
+          "date_obs": "2006-01-10",
+          "exposure_s": 63017.3
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007010",
+          "instrument": "XIS1",
+          "unit": "ae700007010xi1_0_3x3n001b_cl",
+          "epoch": 9,
+          "date_obs": "2006-01-10",
+          "exposure_s": 80290.9
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007010",
+          "instrument": "XIS1",
+          "unit": "ae700007010xi1_0_5x5n001b_cl",
+          "epoch": 9,
+          "date_obs": "2006-01-10",
+          "exposure_s": 63025.3
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007010",
+          "instrument": "XIS2",
+          "unit": "ae700007010xi2_0_3x3n000a_cl",
+          "epoch": 9,
+          "date_obs": "2006-01-10",
+          "exposure_s": 80251.2
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007010",
+          "instrument": "XIS2",
+          "unit": "ae700007010xi2_0_5x5n000a_cl",
+          "epoch": 9,
+          "date_obs": "2006-01-10",
+          "exposure_s": 63017.3
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007010",
+          "instrument": "XIS3",
+          "unit": "ae700007010xi3_0_3x3n000a_cl",
+          "epoch": 9,
+          "date_obs": "2006-01-10",
+          "exposure_s": 80227.2
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007010",
+          "instrument": "XIS3",
+          "unit": "ae700007010xi3_0_5x5n000a_cl",
+          "epoch": 9,
+          "date_obs": "2006-01-10",
+          "exposure_s": 63017.3
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007020",
+          "instrument": "XIS0",
+          "unit": "ae700007020xi0_0_3x3n000c_cl",
+          "epoch": 10,
+          "date_obs": "2006-01-23",
+          "exposure_s": 53949.7
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007020",
+          "instrument": "XIS0",
+          "unit": "ae700007020xi0_0_5x5n000c_cl",
+          "epoch": 10,
+          "date_obs": "2006-01-23",
+          "exposure_s": 44533.7
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007020",
+          "instrument": "XIS1",
+          "unit": "ae700007020xi1_0_3x3n001b_cl",
+          "epoch": 10,
+          "date_obs": "2006-01-23",
+          "exposure_s": 53949.7
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007020",
+          "instrument": "XIS1",
+          "unit": "ae700007020xi1_0_5x5n001b_cl",
+          "epoch": 10,
+          "date_obs": "2006-01-23",
+          "exposure_s": 44533.7
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007020",
+          "instrument": "XIS2",
+          "unit": "ae700007020xi2_0_3x3n000c_cl",
+          "epoch": 10,
+          "date_obs": "2006-01-23",
+          "exposure_s": 53949.7
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007020",
+          "instrument": "XIS2",
+          "unit": "ae700007020xi2_0_5x5n000c_cl",
+          "epoch": 10,
+          "date_obs": "2006-01-23",
+          "exposure_s": 44533.7
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007020",
+          "instrument": "XIS3",
+          "unit": "ae700007020xi3_0_3x3n000c_cl",
+          "epoch": 10,
+          "date_obs": "2006-01-23",
+          "exposure_s": 53949.7
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007020",
+          "instrument": "XIS3",
+          "unit": "ae700007020xi3_0_5x5n000c_cl",
+          "epoch": 10,
+          "date_obs": "2006-01-23",
+          "exposure_s": 44533.7
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007030",
+          "instrument": "XIS0",
+          "unit": "ae700007030xi0_0_3x3n000c_cl",
+          "epoch": 11,
+          "date_obs": "2006-01-28",
+          "exposure_s": 73922.3
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007030",
+          "instrument": "XIS0",
+          "unit": "ae700007030xi0_0_5x5n000c_cl",
+          "epoch": 11,
+          "date_obs": "2006-01-27",
+          "exposure_s": 22769.6
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007030",
+          "instrument": "XIS1",
+          "unit": "ae700007030xi1_0_3x3n001b_cl",
+          "epoch": 11,
+          "date_obs": "2006-01-28",
+          "exposure_s": 73922.3
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007030",
+          "instrument": "XIS1",
+          "unit": "ae700007030xi1_0_5x5n001b_cl",
+          "epoch": 11,
+          "date_obs": "2006-01-27",
+          "exposure_s": 22769.6
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007030",
+          "instrument": "XIS2",
+          "unit": "ae700007030xi2_0_3x3n000c_cl",
+          "epoch": 11,
+          "date_obs": "2006-01-28",
+          "exposure_s": 73930.3
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007030",
+          "instrument": "XIS2",
+          "unit": "ae700007030xi2_0_5x5n000c_cl",
+          "epoch": 11,
+          "date_obs": "2006-01-27",
+          "exposure_s": 22769.6
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007030",
+          "instrument": "XIS3",
+          "unit": "ae700007030xi3_0_3x3n000c_cl",
+          "epoch": 11,
+          "date_obs": "2006-01-28",
+          "exposure_s": 73930.3
+        },
+        {
+          "mission": "Suzaku",
+          "obsid": "700007030",
+          "instrument": "XIS3",
+          "unit": "ae700007030xi3_0_5x5n000c_cl",
+          "epoch": 11,
+          "date_obs": "2006-01-27",
+          "exposure_s": 22769.6
+        }
+      ],
+      "index": 13
+    },
+    {
+      "index": 14,
       "source": "MR 2251-178",
       "dir_name": "07_MR_2251-178",
       "n_epochs": 2,
@@ -668,7 +1683,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 15,
       "source": "Mrk 110",
       "dir_name": "08_Mrk_110",
       "n_epochs": 3,
@@ -732,7 +1747,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 16,
       "source": "Mrk 1148",
       "dir_name": "09_Mrk_1148",
       "n_epochs": 1,
@@ -787,7 +1802,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 17,
       "source": "Mrk 279",
       "dir_name": "10_Mrk_279",
       "n_epochs": 2,
@@ -833,7 +1848,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 18,
       "source": "Mrk 509",
       "dir_name": "11_Mrk_509",
       "n_epochs": 16,
@@ -1104,7 +2119,7 @@
       ]
     },
     {
-      "index": 12,
+      "index": 19,
       "source": "Mrk 766",
       "dir_name": "12_Mrk_766",
       "n_epochs": 2,
@@ -1177,7 +2192,80 @@
       ]
     },
     {
-      "index": 13,
+      "source": "Mrk 841",
+      "dir_name": "20_Mrk_841",
+      "n_epochs": 3,
+      "n_pointed_groups": 7,
+      "contact_sheet": "figures/regions/20_Mrk_841_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101023002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 0,
+          "date_obs": "2015-07-14",
+          "exposure_s": 23419.0
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60101023002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 0,
+          "date_obs": "2015-07-14",
+          "exposure_s": 23404.5
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "80701616002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 1,
+          "date_obs": "2022-01-09",
+          "exposure_s": 53073.4
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "80701616002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 1,
+          "date_obs": "2022-01-09",
+          "exposure_s": 52586.4
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0763790501",
+          "instrument": "EMOS1",
+          "unit": "2856_0763790501_EMOS1_U002_ImagingEvts",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 24434.1
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0763790501",
+          "instrument": "EMOS2",
+          "unit": "2856_0763790501_EMOS2_U002_ImagingEvts",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 24333.7
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0763790501",
+          "instrument": "EPN",
+          "unit": "2856_0763790501_EPN_U002_ImagingEvts",
+          "epoch": 2,
+          "date_obs": "",
+          "exposure_s": 17554.7
+        }
+      ],
+      "index": 20
+    },
+    {
+      "index": 21,
       "source": "Mrk 915",
       "dir_name": "13_Mrk_915",
       "n_epochs": 3,
@@ -1268,7 +2356,7 @@
       ]
     },
     {
-      "index": 14,
+      "index": 22,
       "source": "Mrk 926",
       "dir_name": "14_Mrk_926",
       "n_epochs": 2,
@@ -1341,7 +2429,7 @@
       ]
     },
     {
-      "index": 15,
+      "index": 23,
       "source": "NGC 1566",
       "dir_name": "15_NGC_1566",
       "n_epochs": 2,
@@ -1387,7 +2475,7 @@
       ]
     },
     {
-      "index": 16,
+      "index": 24,
       "source": "NGC 3227",
       "dir_name": "16_NGC_3227",
       "n_epochs": 7,
@@ -1550,7 +2638,161 @@
       ]
     },
     {
-      "index": 17,
+      "source": "NGC 3516",
+      "dir_name": "25_NGC_3516",
+      "n_epochs": 8,
+      "n_pointed_groups": 16,
+      "contact_sheet": "figures/regions/25_NGC_3516_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002042002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 0,
+          "date_obs": "2014-06-24",
+          "exposure_s": 50998.2
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002042002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 0,
+          "date_obs": "2014-06-24",
+          "exposure_s": 50896.9
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002042004",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 1,
+          "date_obs": "2014-07-11",
+          "exposure_s": 72087.6
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60002042004",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 1,
+          "date_obs": "2014-07-11",
+          "exposure_s": 71913.6
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302016002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 2,
+          "date_obs": "2017-12-05",
+          "exposure_s": 28790.9
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302016002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 2,
+          "date_obs": "2017-12-05",
+          "exposure_s": 28742.2
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302016004",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 3,
+          "date_obs": "2017-12-07",
+          "exposure_s": 32720.9
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302016004",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 3,
+          "date_obs": "2017-12-07",
+          "exposure_s": 32659.4
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302016006",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 4,
+          "date_obs": "2017-12-11",
+          "exposure_s": 32951.3
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302016006",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 4,
+          "date_obs": "2017-12-11",
+          "exposure_s": 32889.7
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302016008",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 5,
+          "date_obs": "2017-12-26",
+          "exposure_s": 22290.2
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302016008",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 5,
+          "date_obs": "2017-12-26",
+          "exposure_s": 22234.9
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302016010",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 6,
+          "date_obs": "2017-12-28",
+          "exposure_s": 34108.3
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302016010",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 6,
+          "date_obs": "2017-12-28",
+          "exposure_s": 33996.7
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302016012",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 7,
+          "date_obs": "2017-12-30",
+          "exposure_s": 33343.3
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60302016012",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 7,
+          "date_obs": "2017-12-30",
+          "exposure_s": 33254.1
+        }
+      ],
+      "index": 25
+    },
+    {
+      "index": 26,
       "source": "NGC 3783",
       "dir_name": "17_NGC_3783",
       "n_epochs": 4,
@@ -1632,7 +2874,7 @@
       ]
     },
     {
-      "index": 18,
+      "index": 27,
       "source": "NGC 4051",
       "dir_name": "18_NGC_4051",
       "n_epochs": 1,
@@ -1660,7 +2902,7 @@
       ]
     },
     {
-      "index": 19,
+      "index": 28,
       "source": "NGC 4593",
       "dir_name": "19_NGC_4593",
       "n_epochs": 9,
@@ -1814,7 +3056,53 @@
       ]
     },
     {
-      "index": 20,
+      "source": "NGC 5273",
+      "dir_name": "29_NGC_5273",
+      "n_epochs": 2,
+      "n_pointed_groups": 4,
+      "contact_sheet": "figures/regions/29_NGC_5273_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60061350002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 0,
+          "date_obs": "2014-07-14",
+          "exposure_s": 21117.3
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60061350002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 0,
+          "date_obs": "2014-07-14",
+          "exposure_s": 21078.7
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "90801618002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 1,
+          "date_obs": "2022-07-03",
+          "exposure_s": 18030.5
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "90801618002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 1,
+          "date_obs": "2022-07-03",
+          "exposure_s": 17835.4
+        }
+      ],
+      "index": 29
+    },
+    {
+      "index": 30,
       "source": "NGC 5548",
       "dir_name": "20_NGC_5548",
       "n_epochs": 5,
@@ -1914,7 +3202,7 @@
       ]
     },
     {
-      "index": 21,
+      "index": 31,
       "source": "NGC 6814",
       "dir_name": "21_NGC_6814",
       "n_epochs": 3,
@@ -1978,7 +3266,62 @@
       ]
     },
     {
-      "index": 22,
+      "source": "NGC 7314",
+      "dir_name": "32_NGC_7314",
+      "n_epochs": 1,
+      "n_pointed_groups": 5,
+      "contact_sheet": "figures/regions/32_NGC_7314_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60201031002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 0,
+          "date_obs": "2016-05-13",
+          "exposure_s": 100422.3
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60201031002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 0,
+          "date_obs": "2016-05-13",
+          "exposure_s": 100085.5
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0790650101",
+          "instrument": "EMOS1",
+          "unit": "3009_0790650101_EMOS1_S001_ImagingEvts",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 62227.5
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0790650101",
+          "instrument": "EMOS2",
+          "unit": "3009_0790650101_EMOS2_S002_ImagingEvts",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 62310.0
+        },
+        {
+          "mission": "XMM-Newton",
+          "obsid": "0790650101",
+          "instrument": "EPN",
+          "unit": "3009_0790650101_EPN_S003_ImagingEvts",
+          "epoch": 0,
+          "date_obs": "",
+          "exposure_s": 44474.3
+        }
+      ],
+      "index": 32
+    },
+    {
+      "index": 33,
       "source": "NGC 7469",
       "dir_name": "22_NGC_7469",
       "n_epochs": 7,
@@ -2141,7 +3484,7 @@
       ]
     },
     {
-      "index": 23,
+      "index": 34,
       "source": "NGC 931",
       "dir_name": "23_NGC_931",
       "n_epochs": 2,
@@ -2214,7 +3557,7 @@
       ]
     },
     {
-      "index": 24,
+      "index": 35,
       "source": "SWIFT J212745.6+565636",
       "dir_name": "24_SWIFT_J212745.6+565636",
       "n_epochs": 5,
@@ -2341,7 +3684,7 @@
       ]
     },
     {
-      "index": 25,
+      "index": 36,
       "source": "UGC 06728",
       "dir_name": "25_UGC_06728",
       "n_epochs": 2,
@@ -2387,7 +3730,35 @@
       ]
     },
     {
-      "index": 26,
+      "source": "WKK 1263",
+      "dir_name": "37_WKK_1263",
+      "n_epochs": 1,
+      "n_pointed_groups": 2,
+      "contact_sheet": "figures/regions/37_WKK_1263_regions.png",
+      "groups": [
+        {
+          "mission": "NuSTAR",
+          "obsid": "60160510002",
+          "instrument": "FPMA",
+          "unit": "A",
+          "epoch": 0,
+          "date_obs": "2016-04-27",
+          "exposure_s": 16373.5
+        },
+        {
+          "mission": "NuSTAR",
+          "obsid": "60160510002",
+          "instrument": "FPMB",
+          "unit": "B",
+          "epoch": 0,
+          "date_obs": "2016-04-27",
+          "exposure_s": 16351.7
+        }
+      ],
+      "index": 37
+    },
+    {
+      "index": 38,
       "source": "WKK 4438",
       "dir_name": "26_WKK_4438",
       "n_epochs": 2,

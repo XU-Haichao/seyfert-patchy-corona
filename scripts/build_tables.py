@@ -14,6 +14,11 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+if __package__:
+    from .locked_fits import load_broadband
+else:
+    from locked_fits import load_broadband
+
 import numpy as np
 import pandas as pd
 
@@ -192,7 +197,7 @@ def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     df = pd.read_csv(DATA / "sample_classification_and_groups.csv")
     cs = pd.read_csv(DERIVED / "contours_1sigma_summary.csv")
-    bb = json.loads((DATA / "sources_broadband_ratios.json").read_text())
+    bb = load_broadband(DATA)
     h = json.loads((DERIVED / "hbm_2d_posteriors_v3_summary.json").read_text())
     build_table1(df)
     build_table2(df, cs, bb)

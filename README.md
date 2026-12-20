@@ -11,7 +11,7 @@ Start directly in the browser on GitHub or locally with Jupyter:
 2. **[`source_regions_and_multiepoch_fits.ipynb`](source_regions_and_multiepoch_fits.ipynb)**
    Fully executable source-by-source gallery for all **39 primary Seyfert 1 AGNs** ($\log\lambda_{\rm Edd} \ge -2.5$): loads observation logs and locked `compPSc` parameters from `data/`, and reads and displays each source's approved extraction regions (**163 pointed observations / 379 detector groups**: 102 *NuSTAR*, 44 *XMM--Newton*, 17 *Suzaku*), multi-epoch unfolded broadband spectral fit, and smoothed 2D $(kT_{\rm e},\,\tau_{\rm T})$ likelihood + $1\sigma$ contour directly from disk.
 3. **[`systematics_warm_corona_and_broad_fe.ipynb`](systematics_warm_corona_and_broad_fe.ipynb)**
-   Dedicated executable systematic-sensitivity notebook presenting before-vs-after unfolded spectral fits, residual comparisons, coronal $(kT_{\rm e},\,\tau_{\rm T},\,y)$ shifts, and live 2D HBM $(d,\,g,\,\sigma_{\rm int})$ re-inference under **warm-corona soft-excess modelling** ($N=7$ Tier-1 bare/low-$y$ Non-NLS1s, $0.5\text{--}195\,\mathrm{keV}$) and **broad Fe K$\alpha$ + ionized `ireflect` modelling** ($N=11$ objectively triggered primary AGNs including `MCG -06-30-015` and `2MASX J19373299-0613046`).
+   Dedicated executable systematic-sensitivity notebook presenting before-vs-after unfolded spectral fits, residual comparisons, coronal $(kT_{\rm e},\,\tau_{\rm T},\,y)$ shifts, and live 2D HBM $(d,\,g,\,\sigma_{\rm int})$ re-inference under **warm-corona soft-excess modelling** ($N=7$ Tier-1 bare/low-$y$ Non-NLS1s, $0.5\text{--}195\,\mathrm{keV}$) and **broad Fe K$\alpha$ + ionized `ireflect` modelling** (11 primary AGNs, of which 7 met the residual criteria and 4 were selected manually for additional sensitivity tests (`Ark 120`, `IC 4329A`, `Mrk 926`, `NGC 7469`)).
 
 ## Repository Structure
 
@@ -26,6 +26,7 @@ seyfert-patchy-corona/
 │   ├── all_2d_chi2_grids.json.gz                # Full 2D Delta-chi2 grids for all 39 contour-complete AGNs
 │   ├── extra13_sync_manifest.json               # Live sync audit & completion manifest (39/39, NGC 2992 excluded by logEdd >= -2.5)
 │   ├── gamma_24x24_grid.json                    # Exact compPSc Gamma_{2-10}(kTe, tau_T) 24x24 grid
+│   ├── broadband_inputs.csv                     # Locked compPSc fit and seed parameters for each source
 │   ├── sources_broadband_ratios.json            # Exact compPSc+reflect L_comp^up / L_{2-10} ratios (39 sources)
 │   ├── dloc_g_pair_balance_5eV.csv              # Patchy-slab thermal pair-balance tracks (compPSc)
 │   ├── hemisphere_pair_balance_5eV.csv          # Hemisphere pair-balance reference curve (compPSc)
@@ -54,6 +55,12 @@ seyfert-patchy-corona/
 └── requirements.txt
 ```
 
+## Adopted spectral fits
+
+The three notebooks use the final shared electron temperature and optical depth recorded in the 2D scan headers. The plotted intervals come from the joint contours. The rounded sample and contour tables should not be used to reconstruct the spectra. The two broadband runs use the fitted reflection strength of the first reference group, to which the BAT spectral shape was tied. The fixed 5 eV and disc-temperature runs share these fit parameters. The model grid and the HBM use the released V3 calculation. Alternative warm-corona and broad-line fits are sensitivity checks.
+
+Run the validation below before rebuilding the figures. If a fit changes, recompute both broadband spectra and all dependent products. Changing the parameter labels in the output JSON alone leaves the spectral predictions stale.
+
 ## Quick Start
 
 ```bash
@@ -63,6 +70,9 @@ pip install -r requirements.txt
 
 # (Optional) Regenerate all files in data/derived/ from upstream data/ in pure Python (~5-9 min, no XSPEC/compPSc required):
 python scripts/reproduce_derived_data.py
+
+# Check the 39 fit anchors, both seed runs, contours, spectra and alternative-fit baselines.
+python scripts/locked_fits.py
 
 # Run the main interactive walkthrough:
 jupyter notebook main.ipynb

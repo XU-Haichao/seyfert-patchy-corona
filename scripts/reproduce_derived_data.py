@@ -39,6 +39,7 @@ from matplotlib.path import Path as MplPath
 from matplotlib.tri import Triangulation
 import numpy as np
 from scipy.interpolate import LinearNDInterpolator, RectBivariateSpline
+from scipy.ndimage import gaussian_filter
 from scipy.optimize import brentq
 from scipy.spatial import cKDTree
 from scipy.special import kn, logsumexp
@@ -174,34 +175,100 @@ def _polygon_log_moments_multi(polys_lin: list[np.ndarray]) -> dict:
     }
 
 
-def _extract_closed_1sigma_from_points(pts: np.ndarray, best_kTe: float, best_tau: float) -> list[np.ndarray]:
-    # Deduplicate (kTe, tau) keeping minimum Delta chi2
-    uniq: dict[tuple[float, float], tuple[float, float, float]] = {}
-    for k, t, dc in pts:
-        key = (round(float(k), 5), round(float(t), 7))
-        if key not in uniq or float(dc) < uniq[key][2]:
-            uniq[key] = (float(k), float(t), max(0.0, float(dc)))
-    arr = np.array(list(uniq.values()), dtype=float)
-    lk, lt, dchi = np.log10(arr[:, 0]), np.log10(arr[:, 1]), arr[:, 2]
-    dchi -= dchi.min()
+def _extract_closed_1sigma_from_points(
+    pts: np.ndarray,
+    best_kTe: float,
+    best_tau: float,
+    n_grid: int = 220,
+    smooth_sigma: float = 1.5,
+) -> list[np.ndarray]:
+    """Extract the single smooth closed Delta-chi2 = 2.30 contour around (best_kTe, best_tau).
 
-    tri = Triangulation(lk, lt)
+    Interpolates the lower-envelope profile-likelihood surface in valley-aligned normalized
+    (log10 kTe, log10 y_slab) coordinates on a regular grid so narrow constant-y degeneracy
+    valleys (aspect ratios up to 30:1) are not pinched by isotropic Delaunay triangles and
+    minor local-minimum grid ripples are suppressed, then keeps strictly the single connected
+    1-sigma island containing the global best-fit point.
+    """
+    arr = np.asarray(pts, dtype=float)
+    kTe, tau, dchi = arr[:, 0], arr[:, 1], np.maximum(0.0, arr[:, 2])
+    dchi = dchi - dchi.min()
+
+    u = np.log10(kTe)
+    w = np.log10(y_slab(kTe, tau))
+    u0 = math.log10(best_kTe)
+    w0 = math.log10(float(y_slab(best_kTe, best_tau)))
+
+    in_box = dchi <= 4.0
+    if in_box.sum() < 10:
+        in_box = dchi <= np.percentile(dchi, 30)
+    du = max(float(np.ptp(u[in_box])), 0.01)
+    dw = max(float(np.ptp(w[in_box])), 0.005)
+    su = max(0.5 * du, 0.005)
+    sw = max(0.5 * dw, 0.003)
+
+    # Lower-envelope cell deduplication in normalized (un, wn) removes stalled local-minimum points
+    cell = 0.045
+    un = (u - u0) / su
+    wn = (w - w0) / sw
+    bins: dict[tuple[int, int], tuple[float, float, float]] = {}
+    for ui, wi, di in zip(un, wn, dchi):
+        key = (int(math.floor(ui / cell)), int(math.floor(wi / cell)))
+        if key not in bins or di < bins[key][2]:
+            bins[key] = (float(ui), float(wi), float(di))
+    bins[(0, 0)] = (0.0, 0.0, 0.0)
+    b_arr = np.array(list(bins.values()), dtype=float)
+
+    interp = LinearNDInterpolator(b_arr[:, :2], b_arr[:, 2])
+    pad_u = 0.25 * du
+    pad_w = 0.25 * dw
+    ug = np.linspace(
+        max(float(u.min()), float(u[in_box].min()) - pad_u),
+        min(float(u.max()), float(u[in_box].max()) + pad_u),
+        n_grid,
+    )
+    wg = np.linspace(
+        max(float(w.min()), float(w[in_box].min()) - pad_w),
+        min(float(w.max()), float(w[in_box].max()) + pad_w),
+        n_grid,
+    )
+    UU, WW = np.meshgrid(ug, wg, indexing="xy")
+    Z = interp((UU - u0) / su, (WW - w0) / sw)
+    valid = np.isfinite(Z)
+    if smooth_sigma > 0:
+        Z_num = gaussian_filter(np.where(valid, Z, 0.0), sigma=smooth_sigma)
+        W_den = gaussian_filter(valid.astype(float), sigma=smooth_sigma)
+        Z_sm = np.where(valid & (W_den > 0.5), Z_num / np.maximum(W_den, 1e-6), 50.0)
+    else:
+        Z_sm = np.where(valid, Z, 50.0)
+
     fig, ax = plt.subplots()
-    cs = ax.tricontour(tri, dchi, levels=[2.30])
+    cs = ax.contour(UU, WW, Z_sm, levels=[2.30])
     segs = cs.allsegs[0] if cs.allsegs else []
     plt.close(fig)
 
-    polys_lin = []
+    candidates: list[tuple[bool, float, np.ndarray]] = []
     for s in segs:
-        if len(s) < 4:
+        if len(s) < 6:
             continue
-        if np.hypot(*(s[0] - s[-1])) >= 1e-3:
+        if np.hypot(*(s[0] - s[-1])) >= 1e-2:
             continue
-        lin = np.column_stack([10.0 ** s[:, 0], 10.0 ** s[:, 1]])
-        if not np.allclose(lin[0], lin[-1]):
-            lin = np.vstack([lin, lin[0]])
-        polys_lin.append(lin)
-    return polys_lin
+        if not np.allclose(s[0], s[-1]):
+            s = np.vstack([s, s[0]])
+        contains = bool(MplPath(s).contains_point((u0, w0)))
+        kt_p = 10.0 ** s[:, 0]
+        tau_p = tau_for_y(kt_p, 10.0 ** s[:, 1])
+        lin = np.column_stack([kt_p, tau_p])
+        x0, y0, x1, y1 = s[:-1, 0], s[:-1, 1], s[1:, 0], s[1:, 1]
+        area = abs(0.5 * float(np.sum(x0 * y1 - x1 * y0)))
+        candidates.append((contains, area, lin))
+
+    containing = [c for c in candidates if c[0]]
+    if containing:
+        return [max(containing, key=lambda c: c[1])[2]]
+    if candidates:
+        return [max(candidates, key=lambda c: c[1])[2]]
+    return []
 
 
 def reproduce_contours() -> None:

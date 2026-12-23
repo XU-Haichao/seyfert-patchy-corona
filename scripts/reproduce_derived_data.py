@@ -121,7 +121,7 @@ def _safe_dir_name(idx: int, src: str) -> str:
 
 def _group_short(row: dict) -> str:
     if row.get("in_core_nls1", row.get("in_core_nls1_5")) == "True":
-        return "Core NLS1"
+        return "NLS1"
     if row.get("is_disputed_nls1") == "True":
         return "Disputed NLS1/BLS1"
     return "Strict BLS1"

@@ -55,7 +55,7 @@ def build_table1(df: pd.DataFrame) -> None:
     ]
     for i, r in enumerate(df.sort_values("source").itertuples(index=False), start=1):
         if bool(r.in_core_nls1):
-            sub = "Core NLS1"
+            sub = "NLS1"
         elif bool(r.is_disputed_nls1):
             sub = r"Disputed$^{\dagger}$"
         elif str(r.clagn_status).startswith("Confirmed"):
@@ -75,7 +75,7 @@ def build_table1(df: pd.DataFrame) -> None:
         r"\hline",
         r"\end{tabular}",
         r"\begin{flushleft}",
-        r"\footnotesize Notes: Our primary strict Non-NLS1 sample comprises the 28 non-disputed broad-line Seyfert 1s (18 BLS1 + 10 confirmed optical CLAGN) satisfying $\log\lambda_{\rm Edd} \ge -2.5$, excluding both the 7 Core NLS1s and the 4 optical-classification-disputed objects marked with $^{\dagger}$ (MCG~+04-22-042, Mrk~110, NGC~7314, UGC~06728). Column densities marked $^{\rm u}$ denote BASS DR2 upper limits. Broad Balmer $\mathrm{FWHM}(\mathrm{H}\alpha)$ and $\mathrm{FWHM}(\mathrm{H}\beta)$ are direct BASS DR2 measurements (Mej\'ia-Restrepo et al. 2022); `---' denotes intermediate-type sources without direct broad $\mathrm{H}\beta$ detections.",
+        r"\footnotesize Notes: Our primary strict Non-NLS1 sample comprises the 28 non-disputed broad-line Seyfert 1s (18 BLS1 + 10 confirmed optical CLAGN) satisfying $\log\lambda_{\rm Edd} \ge -2.5$, excluding both the 7 NLS1s and the 4 optical-classification-disputed objects marked with $^{\dagger}$ (MCG~+04-22-042, Mrk~110, NGC~7314, UGC~06728). Column densities marked $^{\rm u}$ denote BASS DR2 upper limits. Broad Balmer $\mathrm{FWHM}(\mathrm{H}\alpha)$ and $\mathrm{FWHM}(\mathrm{H}\beta)$ are direct BASS DR2 measurements (Mej\'ia-Restrepo et al. 2022); `---' denotes intermediate-type sources without direct broad $\mathrm{H}\beta$ detections.",
         r"\end{flushleft}",
         r"\end{table*}",
         "",
@@ -144,7 +144,7 @@ def build_table3(h: dict) -> None:
     blocks = [
         ("strict_bls1_19", f"Strict Non-NLS1 ($N={sc['strict_bls1_19']}$)"),
         ("all27", f"All primary ($N={sc['all27']}$)"),
-        ("core_nls1_5", f"Core NLS1 ($N={sc['core_nls1_5']}$)"),
+        ("core_nls1_5", f"NLS1 ($N={sc['core_nls1_5']}$)"),
     ]
     priors = [
         ("fiducial", "Null (uniform $d, g$)"),

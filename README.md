@@ -17,7 +17,7 @@ Start directly in the browser on GitHub or locally with Jupyter:
 
 ```text
 seyfert-patchy-corona/
-├── main.ipynb                                   # Main results, Figs. 1-7, Fig. B1 & diagnostics
+├── main.ipynb                                   # Main results, Figs. 1-6, Fig. B1 & diagnostics
 ├── source_regions_and_multiepoch_fits.ipynb     # 39-source regions, multi-epoch fits & 1sigma contours
 ├── systematics_warm_corona_and_broad_fe.ipynb   # Warm-corona & broad Fe Kalpha spectral/HBM sensitivity tests
 ├── data/                                        # Irreducible upstream XSPEC & compPSc inputs
